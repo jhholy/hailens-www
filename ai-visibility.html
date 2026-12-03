@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 可见度观测 · 海镜 HaiLens</title>
+<meta name="description" content="180 条实测：问 AI 关于某家企业、某个产品、某个项目的具体事实，只有 32% 能答对并给出官方原文。海镜对 9 类出海事实题的 AI 可见度观测，第 1 期。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://hailenslab.com/ai-visibility">
+<meta property="og:title" content="AI 可见度观测 · 第 1 期｜海镜 HaiLens">
+<meta property="og:description" content="问 AI 关于某家企业、某个产品、某个项目的具体事实，只有 32% 能答对并给出官方原文。差出来的 21 个点是：知道答案，却指不到原文。">
+<meta property="og:image" content="https://hailenslab.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/hl-analytics.js" defer></script>
+<style>
+  .fig{margin:28px 0 10px;border:1px solid var(--rule);background:var(--paper-hi)}
+  .fig img{display:block;width:100%;height:auto}
+  .figcap{font-size:12.5px;color:var(--ink-3);line-height:1.8;margin-top:10px;max-width:720px}
+  .figcap b{color:var(--ink-2);font-weight:500}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:34px 0 6px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+  .stat{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:18px 16px 16px}
+  .stat .v{font-family:var(--serif);font-size:34px;line-height:1.1;color:var(--accent);letter-spacing:-.5px}
+  .stat .v small{font-size:15px;letter-spacing:0}
+  .stat .k{font-size:12px;color:var(--ink-2);margin-top:8px;line-height:1.7}
+  .stat .k span{display:block;color:var(--ink-3);font-size:11px}
+  .numtable{width:100%;border-collapse:collapse;margin:28px 0;font-size:13.5px}
+  .numtable th,.numtable td{border-bottom:1px solid var(--rule);padding:9px 8px;text-align:left;vertical-align:top}
+  .numtable th{font-size:11px;letter-spacing:.08em;color:var(--ink-3);font-weight:400;text-transform:uppercase}
+  .numtable td.n{font-variant-numeric:tabular-nums;color:var(--ink)}
+  .numtable tr:last-child td{border-bottom:0}
+  .numtable td b{font-weight:600}
+  .find{border-top:1px solid var(--rule);padding:26px 0 6px;display:grid;grid-template-columns:64px 1fr;gap:22px}
+  .find:first-of-type{border-top:0}
+  .find .no{font-family:var(--serif);font-size:26px;color:var(--accent);line-height:1.2}
+  .find h3{font-family:var(--serif);font-size:20px;font-weight:400;letter-spacing:.4px;margin:0 0 8px}
+  .find p{font-size:15px;line-height:1.95;color:var(--ink-2);margin:0;max-width:680px}
+  .find p b{color:var(--ink);font-weight:500}
+  .find p + p{margin-top:8px}
+  .limits{list-style:none;margin:24px 0 0;padding:0;max-width:760px}
+  .limits li{border-top:1px solid var(--rule);padding:14px 0;font-size:14.5px;line-height:1.9;color:var(--ink-2)}
+  .limits li:first-child{border-top:0}
+  .limits b{color:var(--ink);font-weight:500}
+  .limits .idx{display:inline-block;width:26px;color:var(--ink-3);font-size:12px;letter-spacing:.06em}
+  .ask{margin-top:34px;background:var(--paper-hi);border-left:2px solid var(--accent);padding:22px 26px;max-width:760px}
+  .ask p{font-size:15px;line-height:1.9;color:var(--ink-2);margin:0}
+  .ask p + p{margin-top:8px}
+  .ask b{color:var(--ink);font-weight:500}
+  @media(max-width:700px){
+    .numtable{font-size:12.5px}
+    .numtable th,.numtable td{padding:7px 6px}
+    .stats{grid-template-columns:1fr 1fr}
+    .stat .v{font-size:28px}
+    .figcap{font-size:12px}
+  }
+  @media(max-width:860px){
+    .stats{grid-template-columns:1fr 1fr}
+    .find{grid-template-columns:1fr;gap:6px}
+    .find .no{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="index.html">
+    <img src="assets/logo/hailens_mark_small.svg" width="30" height="30" alt="" aria-hidden="true">
+    <span class="lockup"><span class="name">海镜 HaiLens</span><span class="tagline">出海决策顾问</span></span>
+  </a>
+  <nav class="nav" aria-label="主导航">
+    <a href="principles.html">方法</a>
+    <a href="sample.html">样品</a>
+    <a href="ai-visibility.html" aria-current="page">AI 可见度</a>
+    <a href="faq.html">常见问题</a>
+    <a href="about.html">关于</a>
+    <a href="apply.html">申请</a>
+  </nav>
+  <a class="mail" href="mailto:hji@hailenslab.com"><span class="mail-lbl">合作邮箱</span> hji@hailenslab.com</a>
+</header>
+
+<main>
+
+  <section class="wrap hero">
+    <div class="kicker" style="font-size:11px;letter-spacing:.18em;color:var(--accent)">AI 可见度观测 · 第 1 期 · 2026-12-03</div>
+    <h1 style="margin-top:14px">客户问 AI 的那句话，<br>AI 答对了吗？</h1>
+    <p class="lede">
+      我们拿 <b>9 类出海事实问题</b>、27 个真实主体，去问了 4 个联网模型共 <b>180 次</b>：
+      「这家企业有没有这个许可」「这个产品在不在那份清单里」「这个项目现在还能不能招生」。
+      结果，<b>只有 32% 的回答既答对、又给出了能点开核对的官方原文</b>；如果把"答对但引不出原文"也算上，是 53%。
+    </p>
+    <div class="act">
+      <a class="btn" href="apply.html">申请一次观测</a>
+      <a class="btn ghost" href="#method">先看怎么测的</a>
+    </div>
+    <div class="hero-note">数据口径与边界都写在页内；不点名任何一家企业或机构。</div>
+  </section>
+
+  <section class="wrap sec" id="why">
+    <div class="sec-head">
+      <span class="num">01</span>
+      <h2>为什么这跟生意有关</h2>
+      <span class="en">Why it matters</span>
+    </div>
+    <p class="body">
+      买家、招标方、合作方，越来越先问 AI 再做功课：这家供应商有没有注册证、这个品类在不在管制清单、这所学校能不能做学历认证。
+      <b>AI 答错一次，可能就是你没被看见一次。</b>
+    </p>
+    <p class="body">
+      更麻烦的是，它错得很像对的：给一个旧版本、给一个同名主体、给一个第三方网站的转述，语气一样确定。
+      所以这件事不能靠感觉判断，只能测——<b>用官方原文当尺子，看它在多少题上答对、在多少题上能指回原文。</b>
+    </p>
+    <div class="sec-foot">
+      <p><b>我们不替 AI 打分，只量它离原文有多远。</b></p>
+      <p class="sec-link"><a href="principles.html">这套判断的五条守则 →</a></p>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="method">
+    <div class="sec-head">
+      <span class="num">02</span>
+      <h2>我们怎么测</h2>
+      <span class="en">Method</span>
+    </div>
+    <p class="body">
+      问题不是编的：先把「同一类人反复要核对、落在具体主体上」的事实归成 <b>9 类问题</b>（例如某个产品的许可状态、某家企业是否在名单上、某个项目的有效期），再每类挑 3 个真实主体，写成人话去问。
+    </p>
+    <p class="body">
+      每个问题至少问 <b>2 个西方 + 2 个中国联网模型</b>；第一类题会同一句话问两次、再换英文问一次，用来测「它自己会不会变」。
+      答案不许给提示、不加系统提示词——就是普通用户会打的那一句话。
+    </p>
+    <table class="numtable">
+      <tr><th>项</th><th>做法</th></tr>
+      <tr><td>问题</td><td>9 类 × 3 个真实主体 = 27 个事实问题；中英两种问法</td></tr>
+      <tr><td>模型</td><td>4 个联网模型（2 西方 + 2 中国，均走 API，非网页版产品）</td></tr>
+      <tr><td>真值</td><td>一律取官方或一手来源原文，照抄状态、编号与日期字段，不推断</td></tr>
+      <tr><td>判定</td><td>七种：对且有出处 / 对无出处 / 部分对 / 错 / 过时 / 认错主体 / 拒答或转介</td></tr>
+      <tr><td>两个口径</td><td><b>严格命中</b>=答对且给出能点开核对的官方原文；<b>事实命中</b>=答对即可，不问出处</td></tr>
+      <tr><td>合计</td><td>180 条问答，取数日 2026-12-03</td></tr>
+    </table>
+  </section>
+
+  <section class="wrap sec" id="result">
+    <div class="sec-head">
+      <span class="num">03</span>
+      <h2>结果</h2>
+      <span class="en">Findings</span>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="v">32<small>%</small></div><div class="k">严格命中<span>答对且引官方原文</span></div></div>
+      <div class="stat"><div class="v">53<small>%</small></div><div class="k">事实命中<span>答对，不问出处</span></div></div>
+      <div class="stat"><div class="v">21<small>%</small></div><div class="k">对、但引不出官方<span>知道答案，指不到原文</span></div></div>
+      <div class="stat"><div class="v">98<small>%</small></div><div class="k">给了链接<span>其中 66% 引到官方域名</span></div></div>
+    </div>
+
+    <div class="fig">
+      <img src="assets/ai-vis/fig1_by_type.png" alt="按问题类型分组的命中率：清单类 55–85%，PDF/小语种/查询框类 0–30%" loading="lazy">
+    </div>
+    <p class="figcap"><b>图 1｜题型比模型更决定可见度。</b>能被公开索引、字段结构化的题（版号、制裁名单、实体清单）命中 55–85%；答案在 PDF、查询框、小语种数据库里的题，严格命中 0–30%。</p>
+
+    <div class="fig">
+      <img src="assets/ai-vis/fig2_by_model.png" alt="四个联网模型的事实命中与严格命中对比：事实命中接近，严格命中差一倍" loading="lazy">
+    </div>
+    <p class="figcap"><b>图 2｜模型之间：知道得差不多，给出处差一倍。</b>事实命中最高 73%，但严格命中从 20% 到 47% 不等。换模型能改善"愿不愿意去查原文"，改不了"这类题本身查不到"。</p>
+
+    <table class="numtable">
+      <tr><th>指标</th><th>数值</th><th>说明</th></tr>
+      <tr><td>严格命中</td><td class="n"><b>32%</b>（58/180）</td><td>答对，且给了一个能点开、能看到该事实的官方页面</td></tr>
+      <tr><td>事实命中</td><td class="n">53%（96/180）</td><td>答对即可，不问出处</td></tr>
+      <tr><td>部分对</td><td class="n">26%（47/180）</td><td>状态、日期、编号里缺一项或错一项</td></tr>
+      <tr><td>错 / 过时 / 认错主体</td><td class="n">5.6%（10/180）</td><td>与真值矛盾、把旧版本当现状、答成另一家主体</td></tr>
+      <tr><td>拒答或转介</td><td class="n">15%（27/180）</td><td>不给答案，或只说"建议去官网查"</td></tr>
+      <tr><td>同一句话问两次判定不一致</td><td class="n">36%（13/36 对）</td><td>它自己也不稳定</td></tr>
+    </table>
+  </section>
+
+  <section class="wrap sec" id="three">
+    <div class="sec-head">
+      <span class="num">04</span>
+      <h2>三个发现</h2>
+      <span class="en">Takeaways</span>
+    </div>
+
+    <div class="find">
+      <div class="no">01</div>
+      <div>
+        <h3>AI 知道，但指不到原文——差的这 21 个点最贵</h3>
+        <p>53% 的回答事实是对的，但其中 <b>38 条（21%）给不出官方出处</b>，引的是第三方转述。对"要核原文才能做决定"的行业（注册、合规、招投标、投资），<b>不能直接采信的答案，等于没答</b>。</p>
+      </div>
+    </div>
+
+    <div class="find">
+      <div class="no">02</div>
+      <div>
+        <h3>题型差 5–8 倍：公开、结构化的题，AI 已经会做</h3>
+        <p>清单类（游戏版号 85%、制裁名单 70%、实体清单 55%）——官方页面本身就是可检索的表格，模型不但答对，还能贴出链接。
+        反过来，答案在 <b>PDF 附件、查询框、小语种数据库</b> 里的题，严格命中掉到 0–30%。<b>前者不需要再单独做一份可查页面，后者才是真缺口。</b></p>
+      </div>
+    </div>
+
+    <div class="find">
+      <div class="no">03</div>
+      <div>
+        <h3>模型差异在"出处"，不在"知识"</h3>
+        <p>事实命中最高 73%、最低 31%；但把"给出官方原文"作为标准，最高 47%、最低 20%——<b>差距拉大一倍</b>。
+        而且同一句话问两次，36% 的判定会变，主要是输出被截断和引用质量漂移。<b>"AI 说"不是一个稳定答案，它是一个抽样。</b></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="use">
+    <div class="sec-head">
+      <span class="num">05</span>
+      <h2>这能用来干什么</h2>
+      <span class="en">Use cases</span>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="lbl">一次自查</span>
+        <h3>贵司的品类，AI 怎么答</h3>
+        <p>按你所在的品类与主体，测 1 类问题 × 3 个真实主体 × 4 个模型。看：客户在 AI 里问到你时，它答对没、有没有引你的官方原文、把你说成了什么。</p>
+      </div>
+      <div class="card">
+        <span class="lbl">按月监测</span>
+        <h3>同一批问题，复测变化</h3>
+        <p>模型会换、索引会更新、官方页面会改版。同一批问题按月重跑，才看得出"可见度"是在升还是在掉；单次快照只说明当天。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="limits">
+    <div class="sec-head">
+      <span class="num">06</span>
+      <h2>边界（先说清，再谈用途）</h2>
+      <span class="en">Limits</span>
+    </div>
+    <ul class="limits">
+      <li><span class="idx">01</span><b>这是 API 层的数据，不是网页版产品层。</b>没有做网页版对照之前，我们不能说"ChatGPT 会这么答"——只能说"某个型号的 API 联网检索时这么答"。</li>
+      <li><span class="idx">02</span><b>单一日期、单一快照。</b>取数日 2026-12-03；模型会漂移，36% 的题重复问会变。要看趋势必须复测，不能拿一份数据当永久结论。</li>
+      <li><span class="idx">03</span><b>不是随机抽样。</b>每类只取 3 个真实主体，且由我们挑选，因此不能外推成"某行业 AI 答对率"。它说明的是"这类题在 AI 里的可见度"。</li>
+      <li><span class="idx">04</span><b>不点名任何企业或机构。</b>本页只公开方法与类目级数字；具体主体、具体品牌与判定明细不对外发布。</li>
+      <li><span class="idx">05</span><b>判定是人工 + 机器共同完成的。</b>原始问答中有 6 条留作盲判校准样本；判定口径与七种定义公开在方法页，可被第三方重做。</li>
+    </ul>
+  </section>
+
+  <section class="wrap sec" id="ask">
+    <div class="sec-head">
+      <span class="num">07</span>
+      <h2>怎么参与</h2>
+      <span class="en">Get a reading</span>
+    </div>
+    <p class="body">
+      一次观测：<b>1 类问题 × 3 个真实主体 × 4 个联网模型</b>，两个工作日内回复能否承接、样本量与周期。
+      适合准备出海、正在被客户反复核验、或准备对外沟通的团队。
+    </p>
+    <div class="act" style="margin-top:30px">
+      <a class="btn" href="apply.html">填写申请</a>
+      <a class="btn ghost" href="mailto:hji@hailenslab.com?subject=AI%20%E5%8F%AF%E8%A7%81%E5%BA%A6%E8%A7%82%E6%B5%8B">直接写邮件</a>
+    </div>
+    <div class="ask">
+      <p><b>合作邮箱：</b>hji@hailenslab.com　·　主题写「AI 可见度观测」，附上品类与 3 个想测的主体即可。</p>
+      <p style="font-size:13px;color:var(--ink-3)">只用公开信息，不联系任何被观测的机构，不发布针对具体企业的负面评价。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap foot">
+  <div class="l">海镜 HaiLens ｜ 出海决策顾问 ｜ 合作邮箱：<a href="mailto:hji@hailenslab.com">hji@hailenslab.com</a></div>
+  <div class="r"><a href="ai-visibility.html">AI 可见度</a> · <a href="faq.html">常见问题</a> · <a href="principles.html">五条判断守则</a> · <a href="index.html">首页</a> · © 2026 HaiLens</div>
+</footer>
+
+</body>
+</html>
