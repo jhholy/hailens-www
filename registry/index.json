@@ -110,7 +110,7 @@
   },
   {
    "slug": "apt-medical",
-   "name": "APT Medical",
+   "name": "Apt Medical",
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
@@ -161,7 +161,7 @@
   },
   {
    "slug": "ave-science-technology",
-   "name": "AVE Science & Technology Co., Ltd.",
+   "name": "Ave Science & Technology Co., Ltd.",
    "entity": "confirmed",
    "whx2027": true,
    "categories": [],
@@ -249,7 +249,7 @@
   },
   {
    "slug": "bloomden",
-   "name": "Bloomden",
+   "name": "BLOOMDEN",
    "entity": "pending",
    "whx2027": false,
    "categories": [
@@ -301,7 +301,7 @@
   },
   {
    "slug": "changzhou-care-de-sanitary",
-   "name": "Changzhou Care- DE Sanitary",
+   "name": "Changzhou Care- De Sanitary",
    "entity": "pending",
    "whx2027": false,
    "categories": [],
@@ -448,7 +448,7 @@
   },
   {
    "slug": "citotest",
-   "name": "Citotest",
+   "name": "CITOTEST",
    "entity": "pending",
    "whx2027": true,
    "categories": [
@@ -521,7 +521,7 @@
   },
   {
    "slug": "dongguan-tt-medical",
-   "name": "Dongguan TT Medical, INC.",
+   "name": "Dongguan Tt Medical, INC.",
    "entity": "pending",
    "whx2027": false,
    "categories": [
@@ -559,7 +559,7 @@
   },
   {
    "slug": "elite-medical-nanjing",
-   "name": "Elite Medical ( Nanjing ) Co., Ltd",
+   "name": "Elite Medical (Nanjing) Co., Ltd",
    "entity": "pending",
    "whx2027": false,
    "categories": [
@@ -575,7 +575,7 @@
   },
   {
    "slug": "ezisurg",
-   "name": "Ezisurg",
+   "name": "EZISURG",
    "entity": "pending",
    "whx2027": false,
    "categories": [
@@ -710,7 +710,7 @@
   },
   {
    "slug": "guangzhou-t-k-medical-instrument",
-   "name": "Guangzhou T.K Medical Instrument Co.., LT",
+   "name": "Guangzhou T.k Medical Instrument Co.., Lt",
    "entity": "pending",
    "whx2027": false,
    "categories": [
@@ -994,7 +994,7 @@
   },
   {
    "slug": "intco",
-   "name": "Intco",
+   "name": "INTCO",
    "entity": "pending",
    "whx2027": null,
    "categories": [
@@ -1142,7 +1142,7 @@
   },
   {
    "slug": "jiaxing-u-life-med-device-technology",
-   "name": "Jiaxing U-life MED Device Technology Co., Ltd",
+   "name": "Jiaxing U-life Med Device Technology Co., Ltd",
    "entity": "pending",
    "whx2027": false,
    "categories": [
@@ -1180,7 +1180,7 @@
   },
   {
    "slug": "lifetech",
-   "name": "Lifetech",
+   "name": "LIFETECH",
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
@@ -1210,7 +1210,7 @@
   },
   {
    "slug": "medplus",
-   "name": "Medplus",
+   "name": "MEDPLUS",
    "entity": "confirmed",
    "whx2027": null,
    "categories": [
@@ -1243,7 +1243,7 @@
   },
   {
    "slug": "microport",
-   "name": "Microport",
+   "name": "MICROPORT",
    "entity": "pending",
    "whx2027": true,
    "categories": [
@@ -1260,7 +1260,7 @@
   },
   {
    "slug": "mindray",
-   "name": "Mindray",
+   "name": "MINDRAY",
    "entity": "pending",
    "whx2027": null,
    "categories": [
@@ -1280,7 +1280,7 @@
   },
   {
    "slug": "mole-jiangsu-mole-bioscience",
-   "name": "Jiangsu Mole Bioscience Co., Ltd (mole)",
+   "name": "Jiangsu Mole Bioscience Co., Ltd (MOLE)",
    "entity": "confirmed",
    "whx2027": true,
    "categories": [],
@@ -1291,7 +1291,7 @@
   },
   {
    "slug": "mpack",
-   "name": "Mpack",
+   "name": "MPACK",
    "entity": "pending",
    "whx2027": false,
    "categories": [
@@ -1319,7 +1319,7 @@
   },
   {
    "slug": "nanjing-eco-microwave-system",
-   "name": "Nanjing ECO Microwave System Co., Ltd",
+   "name": "Nanjing Eco Microwave System Co., Ltd",
    "entity": "pending",
    "whx2027": false,
    "categories": [
@@ -1456,7 +1456,7 @@
   },
   {
    "slug": "ningbo-ing-tiger-crafts",
-   "name": "Ningbo ING Tiger Crafts Co., Ltd",
+   "name": "Ningbo Ing Tiger Crafts Co., Ltd",
    "entity": "pending",
    "whx2027": false,
    "categories": [
@@ -1485,7 +1485,7 @@
   },
   {
    "slug": "ningbo-maxsecurity-imp-exp",
-   "name": "Ningbo Maxsecurity IMP AND EXP Co., Ltd",
+   "name": "Ningbo Maxsecurity Imp And Exp Co., Ltd",
    "entity": "pending",
    "whx2027": false,
    "categories": [],
@@ -1554,7 +1554,7 @@
   },
   {
    "slug": "ningbo-tianbo-first-aid-product",
-   "name": "Ningbo Tianbo First AID Product Co.",
+   "name": "Ningbo Tianbo First Aid Product Co.",
    "entity": "confirmed",
    "whx2027": false,
    "categories": [],
@@ -1579,7 +1579,7 @@
   },
   {
    "slug": "panther",
-   "name": "Panther",
+   "name": "PANTHER",
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
@@ -1594,7 +1594,7 @@
   },
   {
    "slug": "qingdao-dmd-medical-technology",
-   "name": "Qingdao DMD Medical Technology Co.",
+   "name": "Qingdao Dmd Medical Technology Co.",
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
@@ -1729,7 +1729,7 @@
   },
   {
    "slug": "shanghai-hxrt-md",
-   "name": "Shanghai Hxrt MD Co., Ltd",
+   "name": "Shanghai Hxrt Md Co., Ltd",
    "entity": "pending",
    "whx2027": false,
    "categories": [],
@@ -2096,7 +2096,7 @@
   },
   {
    "slug": "vhmed-nantong",
-   "name": "Vhmed(nantong)Co., Ltd",
+   "name": "VHMED(NANTONG)Co., Ltd",
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
@@ -2199,7 +2199,7 @@
   },
   {
    "slug": "yangzhou-super-union-med-mater",
-   "name": "Yangzhou Super Union MED Mater",
+   "name": "Yangzhou Super Union Med Mater",
    "entity": "pending",
    "whx2027": false,
    "categories": [],
@@ -2210,7 +2210,7 @@
   },
   {
    "slug": "yangzhou-superunion-import-export",
-   "name": "Yangzhou Superunion Import AND Export",
+   "name": "Yangzhou Superunion Import And Export",
    "entity": "pending",
    "whx2027": false,
    "categories": [
