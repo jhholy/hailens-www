@@ -1,0 +1,2421 @@
+{
+ "as_of": "2026-12-04",
+ "entries": [
+  {
+   "slug": "aerove-product-jiangsu",
+   "name": "AEROVE PRODUCT JIANGSU CO LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "401168"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "aidite-qinhuangdao-technology",
+   "name": "AIDITE (QINHUANGDAO) TECHNOLOGY CO.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "牙科"
+   ],
+   "suppliers": [
+    "400920"
+   ],
+   "latest_sfda_expiry": "2029-10-07"
+  },
+  {
+   "slug": "aikang-medtech",
+   "name": "Aikang MedTech Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [
+    "400287"
+   ],
+   "latest_sfda_expiry": "2027-09-17"
+  },
+  {
+   "slug": "anhui-intco-medical-products",
+   "name": "ANHUI INTCO MEDICAL PRODUCTS",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "401126"
+   ],
+   "latest_sfda_expiry": "2027-12-09"
+  },
+  {
+   "slug": "anhui-medpurest-medical-technology-co-ltd",
+   "name": "Anhui MedPurest Medical Technology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "检验通用试剂/耗材",
+    "骨科/植入物",
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400544",
+    "400720",
+    "402022"
+   ],
+   "latest_sfda_expiry": "2027-03-27"
+  },
+  {
+   "slug": "anong-medical-instrument-changshu",
+   "name": "ANONG Medical Instrument (Changshu) Co.,",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "缝合/吻合器"
+   ],
+   "suppliers": [
+    "400471"
+   ],
+   "latest_sfda_expiry": "2027-02-12"
+  },
+  {
+   "slug": "anqing-weiruima-new-material-technology",
+   "name": "Anqing Weiruima New Material Technology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400720"
+   ],
+   "latest_sfda_expiry": "2028-06-27"
+  },
+  {
+   "slug": "anqing-yipak-packaging-material",
+   "name": "Anqing Yipak Packaging Material Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "消毒供应/包装",
+    "微生物/培养",
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400293",
+    "400564",
+    "400680",
+    "400720"
+   ],
+   "latest_sfda_expiry": "2029-02-28"
+  },
+  {
+   "slug": "apt-medical",
+   "name": "APT MEDICAL",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "检验通用试剂/耗材",
+    "注射/穿刺/导管",
+    "介入/心血管"
+   ],
+   "suppliers": [
+    "400293"
+   ],
+   "latest_sfda_expiry": "2029-10-28"
+  },
+  {
+   "slug": "assure-tech-hangzhou",
+   "name": "Assure Tech (Hangzhou) Co.Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [
+    "400154"
+   ],
+   "latest_sfda_expiry": "2029-04-26"
+  },
+  {
+   "slug": "auckland-medical-polymer-tianjin",
+   "name": "AUCKLAND MEDICAL POLYMER TIANJIN CO LTD",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [
+    "401168"
+   ],
+   "latest_sfda_expiry": "2029-07-12"
+  },
+  {
+   "slug": "autobio-diagnotics",
+   "name": "AUTOBIO DIAGNOTICS CO LTD",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [
+    "检验通用试剂/耗材",
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400001"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "ave-science-technology",
+   "name": "AVE SCIENCE & TECHNOLOGY CO., LTD.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [
+    "400287"
+   ],
+   "latest_sfda_expiry": "2028-09-14"
+  },
+  {
+   "slug": "baron-china",
+   "name": "Baron (china) Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "beijing-demax-medical-technology",
+   "name": "Beijing Demax Medical Technology Co., LT",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "401575"
+   ],
+   "latest_sfda_expiry": "2028-07-22"
+  },
+  {
+   "slug": "beijing-mintmedico-technology",
+   "name": "BEIJING MINTMEDICO TECHNOLOGY",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400156"
+   ],
+   "latest_sfda_expiry": "2028-01-20"
+  },
+  {
+   "slug": "beijing-taijieweiye-technology",
+   "name": "BEIJING TAIJIEWEIYE TECHNOLOGY CO.LTD",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "401490"
+   ],
+   "latest_sfda_expiry": "2028-12-21"
+  },
+  {
+   "slug": "beijing-target-medical-technologies",
+   "name": "Beijing Target Medical Technologies, Inc",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "监护/生命支持",
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "401330"
+   ],
+   "latest_sfda_expiry": "2027-08-16"
+  },
+  {
+   "slug": "beijing-zksk-technology",
+   "name": "Beijing ZKSK Technology",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [
+    "400544",
+    "400579",
+    "400638"
+   ],
+   "latest_sfda_expiry": "2029-10-15"
+  },
+  {
+   "slug": "bloomden",
+   "name": "BLOOMDEN",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "牙科"
+   ],
+   "suppliers": [
+    "400323"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "blue-sail",
+   "name": "BLUE SAIL",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "401087"
+   ],
+   "latest_sfda_expiry": "2027-04-13"
+  },
+  {
+   "slug": "changsha-changjiu-medical-technology",
+   "name": "Changsha Changjiu Medical Technology",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "眼科"
+   ],
+   "suppliers": [
+    "400243"
+   ],
+   "latest_sfda_expiry": "2028-06-20"
+  },
+  {
+   "slug": "changzhou-ankang-medical-instruments",
+   "name": "Changzhou Ankang Medical Instruments Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "骨科/植入物"
+   ],
+   "suppliers": [
+    "400195"
+   ],
+   "latest_sfda_expiry": "2028-06-13"
+  },
+  {
+   "slug": "changzhou-care-de-sanitary",
+   "name": "CHANGZHOU CARE- DE SANITARY",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400846"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "changzhou-care-de-sanitary-material",
+   "name": "Changzhou Care-de Sanitary Material Co LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400529",
+    "400846",
+    "401168"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "changzhou-dsb-medical",
+   "name": "Changzhou DSB Medical Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "消毒供应/包装"
+   ],
+   "suppliers": [
+    "400293"
+   ],
+   "latest_sfda_expiry": "2027-03-11"
+  },
+  {
+   "slug": "changzhou-haiers-medical-devices",
+   "name": "Changzhou Haiers Medical Devices Co., Lt",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜"
+   ],
+   "suppliers": [
+    "401105"
+   ],
+   "latest_sfda_expiry": "2027-03-06"
+  },
+  {
+   "slug": "changzhou-intl-trade-enterprises-coo",
+   "name": "Changzhou Intl Trade and Enterprises Coo",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400562"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "changzhou-xin-neng-yuan-medical-stapler",
+   "name": "Changzhou Xin Neng Yuan Medical Stapler",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜",
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "400464"
+   ],
+   "latest_sfda_expiry": "2029-03-30"
+  },
+  {
+   "slug": "chengdu-oci-medical-devices",
+   "name": "Chengdu OCI Medical Devices",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "透析/CRRT",
+    "消毒供应/包装"
+   ],
+   "suppliers": [
+    "401169"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "china-huaida",
+   "name": "China Huaida",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400568"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "china-huida",
+   "name": "China Huida",
+   "entity": "pending",
+   "whx2027": null,
+   "categories": [
+    "检验通用试剂/耗材",
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400568"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "chongqing-jinshan-science-technology",
+   "name": "CHONGQING JINSHAN SCIENCE & TECHNOLOGY",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜",
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400579"
+   ],
+   "latest_sfda_expiry": "2028-02-26"
+  },
+  {
+   "slug": "chongqing-new-world-trading-cnwtc",
+   "name": "Chongqing New World Trading Co., Ltd. (CNWTC)",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "微生物/培养"
+   ],
+   "suppliers": [
+    "400154",
+    "400529",
+    "401702"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "citotest",
+   "name": "CITOTEST",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [
+    "病理/免疫组化",
+    "病床/家具",
+    "医用气体",
+    "分子/核酸"
+   ],
+   "suppliers": [
+    "400154",
+    "400186",
+    "400192",
+    "400418",
+    "400631",
+    "401182"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "dongguan-kaiser-technology",
+   "name": "Dongguan Kaiser Technology",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "骨科/植入物"
+   ],
+   "suppliers": [
+    "400537"
+   ],
+   "latest_sfda_expiry": "2029-02-28"
+  },
+  {
+   "slug": "dongguan-linkwin-electronics-co-ltd",
+   "name": "Dongguan Linkwin Electronics Co.,Ltd",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400574",
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "dongguan-supercare-medical-products",
+   "name": "Dongguan Supercare Medical Products",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "骨科/植入物",
+    "过敏原/免疫检测",
+    "康复/压力衣"
+   ],
+   "suppliers": [
+    "400497",
+    "400619"
+   ],
+   "latest_sfda_expiry": "2029-04-28"
+  },
+  {
+   "slug": "dongguan-tondaus-meditech",
+   "name": "DONGGUAN TONDAUS MEDITECH",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400482"
+   ],
+   "latest_sfda_expiry": "2027-08-07"
+  },
+  {
+   "slug": "dongguan-tt-medical",
+   "name": "DONGGUAN TT MEDICAL, INC.",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400209",
+    "400720"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "dongguan-zsr-biomedical-technology",
+   "name": "Dongguan ZSR Biomedical Technology Co. Ltd.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400492"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "dynamiker-biotechnology-tianjin-l",
+   "name": "Dynamiker Biotechnology (Tianjin) Co., L",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "血气/POCT"
+   ],
+   "suppliers": [
+    "400287"
+   ],
+   "latest_sfda_expiry": "2027-11-23"
+  },
+  {
+   "slug": "elite-medical-nanjing",
+   "name": "ELITE MEDICAL ( NANJING ) CO., LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管",
+    "耳鼻喉/气道",
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400013",
+    "400544"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "ezisurg",
+   "name": "EZISURG",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜"
+   ],
+   "suppliers": [
+    "400115",
+    "400824"
+   ],
+   "latest_sfda_expiry": "2029-09-24"
+  },
+  {
+   "slug": "foshan-dahao-medical-technology",
+   "name": "Foshan Dahao Medical Technology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "康复/压力衣",
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "400720"
+   ],
+   "latest_sfda_expiry": "2027-08-16"
+  },
+  {
+   "slug": "foshan-dongfang-medical-equipment-manufa",
+   "name": "FOSHAN DONGFANG MEDICAL EQUIPMENT MANUFA",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "骨科/植入物"
+   ],
+   "suppliers": [
+    "400619"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangdong-baihe-medical-technology",
+   "name": "Guangdong Baihe Medical Technology Co.,",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "注射/穿刺/导管",
+    "透析/CRRT",
+    "消毒供应/包装",
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "400529",
+    "400619"
+   ],
+   "latest_sfda_expiry": "2027-05-27"
+  },
+  {
+   "slug": "guangzhou-aoqun-brush-industry-technolog",
+   "name": "Guangzhou Aoqun Brush Industry Technolog",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管",
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400680"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangzhou-becon-bio-technology",
+   "name": "Guangzhou Becon Bio Technology Co., Ltd",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400249"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangzhou-kaizmed",
+   "name": "Guangzhou KAIZMED",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "401371"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangzhou-leafing-science",
+   "name": "Guangzhou Leafing Science Co., Ltd",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400431"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangzhou-maidfirm-medical-equipment",
+   "name": "Guangzhou Maidfirm Medical Equipment Co.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "骨科/植入物"
+   ],
+   "suppliers": [
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangzhou-ronc-electronic-technology",
+   "name": "Guangzhou Ronc Electronic Technology Co., Ltd",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangzhou-t-k-medical-instrument",
+   "name": "GUANGZHOU T.K MEDICAL INSTRUMENT CO., LT",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜",
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "401471"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangzhou-tian-hong-medical-technology-c",
+   "name": "GUANGZHOU TIAN HONG MEDICAL TECHNOLOGY C",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "骨科/植入物"
+   ],
+   "suppliers": [
+    "400662"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangzhou-xinzhu-adhesive-material-co-ltd",
+   "name": "Guangzhou Xinzhu Adhesive Material Co., LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "haian-medigauze",
+   "name": "HAIAN MEDIGAUZE CO. LTD",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400544"
+   ],
+   "latest_sfda_expiry": "2029-09-02"
+  },
+  {
+   "slug": "hainan-poly-pharm",
+   "name": "Hainan Poly Pharm Co., Ltd",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "hangzhou-ags-medtech",
+   "name": "Hangzhou AGS MedTech Co. Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "病理/免疫组化",
+    "手术器械",
+    "检验通用试剂/耗材",
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400229",
+    "400239"
+   ],
+   "latest_sfda_expiry": "2027-01-18"
+  },
+  {
+   "slug": "hangzhou-boer-medical-instrument",
+   "name": "Hangzhou Boer Medical Instrument Co., Lt",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜",
+    "检验通用试剂/耗材",
+    "监护/生命支持",
+    "消毒供应/包装",
+    "缝合/吻合器"
+   ],
+   "suppliers": [
+    "400214"
+   ],
+   "latest_sfda_expiry": "2029-10-19"
+  },
+  {
+   "slug": "hangzhou-formed-medical-devices",
+   "name": "Hangzhou Formed Medical Devices Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "监护/生命支持",
+    "耳鼻喉/气道",
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400482",
+    "400599"
+   ],
+   "latest_sfda_expiry": "2027-08-21"
+  },
+  {
+   "slug": "hangzhou-kangji-medical-instrument",
+   "name": "Hangzhou Kangji Medical Instrument Co.,",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜",
+    "检验通用试剂/耗材",
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400083",
+    "400471",
+    "400824"
+   ],
+   "latest_sfda_expiry": "2028-08-16"
+  },
+  {
+   "slug": "hangzhou-rollmed",
+   "name": "Hangzhou Rollmed Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400431",
+    "400962"
+   ],
+   "latest_sfda_expiry": "2029-04-19"
+  },
+  {
+   "slug": "hangzhou-tappa-medical-technology",
+   "name": "Hangzhou Tappa Medical Technology Co.,Lt",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "耳鼻喉/气道"
+   ],
+   "suppliers": [
+    "400844"
+   ],
+   "latest_sfda_expiry": "2028-12-30"
+  },
+  {
+   "slug": "hangzhou-valued-medtech",
+   "name": "HANGZHOU VALUED MEDTECH.CO.LTD",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜"
+   ],
+   "suppliers": [
+    "400726"
+   ],
+   "latest_sfda_expiry": "2021-12-21"
+  },
+  {
+   "slug": "hangzhou-yoniner-phannaceutical",
+   "name": "Hangzhou Yoniner Phannaceutical Co.,Ltd.",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400482"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "hefei-c-p-nonwoven-products",
+   "name": "Hefei C&P Nonwoven Products Co.,Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "病床/家具",
+    "消毒供应/包装",
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400413"
+   ],
+   "latest_sfda_expiry": "2027-12-22"
+  },
+  {
+   "slug": "hubei-borun-biotechnology",
+   "name": "HUBEI BORUN BIOTECHNOLOGY",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "400471"
+   ],
+   "latest_sfda_expiry": "2027-09-05"
+  },
+  {
+   "slug": "hubei-runsan-medical-products",
+   "name": "Hubei Runsan Medical Products Co, Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400497"
+   ],
+   "latest_sfda_expiry": "2027-08-07"
+  },
+  {
+   "slug": "hunan-ceramaster",
+   "name": "HUNAN CERAMASTER",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "牙科"
+   ],
+   "suppliers": [
+    "400580"
+   ],
+   "latest_sfda_expiry": "2028-06-24"
+  },
+  {
+   "slug": "hunan-endoso-lif-e-technology",
+   "name": "Hunan Endoso Lif e Technology Co., Ltd.",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "介入/心血管",
+    "腔镜/内镜"
+   ],
+   "suppliers": [
+    "401974"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "hygeia-medical-kunshan",
+   "name": "Hygeia Medical (Kunshan) Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400293"
+   ],
+   "latest_sfda_expiry": "2028-08-26"
+  },
+  {
+   "slug": "igenesis-shanghai",
+   "name": "Igenesis (Shanghai) Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400287"
+   ],
+   "latest_sfda_expiry": "2028-09-10"
+  },
+  {
+   "slug": "innolcon-medical-technology-suzhou",
+   "name": "Innolcon Medical Technology (Suzhou) Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜"
+   ],
+   "suppliers": [
+    "400726",
+    "401974"
+   ],
+   "latest_sfda_expiry": "2028-08-26"
+  },
+  {
+   "slug": "intco",
+   "name": "INTCO",
+   "entity": "pending",
+   "whx2027": null,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "401013"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "intec-products",
+   "name": "InTec PRODUCTS, INC.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [
+    "401201"
+   ],
+   "latest_sfda_expiry": "2026-04-05"
+  },
+  {
+   "slug": "jiangsu-brightness-medical-device",
+   "name": "Jiangsu Brightness Medical Device Co.,Lt",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "401373"
+   ],
+   "latest_sfda_expiry": "2028-09-21"
+  },
+  {
+   "slug": "jiangsu-hansoh-pharmaceutical",
+   "name": "JIANGSU HANSOH PHARMACEUTICAL GROUP CO",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "jiangsu-hengrui-pharmaceuticals",
+   "name": "JIANGSU HENGRUI PHARMACEUTICALS CO LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "jiangsu-kangbao-medical-equipment",
+   "name": "Jiangsu Kangbao Medical Equipment Co.,",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "消毒供应/包装",
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400544"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "jiangsu-kangjian-medical",
+   "name": "JIANGSU KANGJIAN MEDICAL",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [
+    "400529"
+   ],
+   "latest_sfda_expiry": "2028-05-27"
+  },
+  {
+   "slug": "jiangsu-medakor-healthy-articles",
+   "name": "Jiangsu Medakor Healthy Articles Co., Lt",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400544"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "jiangsu-medplus-non-woven-manufacturer",
+   "name": "Jiangsu Medplus Non-Woven Manufacturer Co.Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400249"
+   ],
+   "latest_sfda_expiry": "2025-10-02"
+  },
+  {
+   "slug": "jiangsu-newvalue",
+   "name": "JIANGSU NEWVALUE",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "耳鼻喉/气道",
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400482"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "jiangsu-saikang-medical",
+   "name": "jiangsu saikang medical co",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [
+    "400720"
+   ],
+   "latest_sfda_expiry": "2029-09-07"
+  },
+  {
+   "slug": "jiangsu-vedkang-medical-science-techno",
+   "name": "Jiangsu Vedkang Medical Science & Techno",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "病理/免疫组化",
+    "注射/穿刺/导管",
+    "手术器械",
+    "腔镜/内镜",
+    "介入/心血管",
+    "监护/生命支持",
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "400008"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "jiaxing-u-life-med-device-technology",
+   "name": "JIAXING U-LIFE MED DEVICE TECHNOLOGY CO LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "耳鼻喉/气道",
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400252"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "keuro-medtech-hangzhou-lee-kai-technolog",
+   "name": "Keuro MedTech/Hangzhou Lee Kai Technolog",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400982"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "lianyungang-tiannuo",
+   "name": "LIANYUNGANG TIANNUO",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "眼科"
+   ],
+   "suppliers": [
+    "400695"
+   ],
+   "latest_sfda_expiry": "2028-11-06"
+  },
+  {
+   "slug": "lifetech",
+   "name": "LIFETECH",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "介入/心血管",
+    "注射/穿刺/导管",
+    "康复/压力衣",
+    "影像/放射",
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "400483"
+   ],
+   "latest_sfda_expiry": "2029-03-04"
+  },
+  {
+   "slug": "medcaptain-medical-technology",
+   "name": "Medcaptain Medical Technology Co Ltd",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400008"
+   ],
+   "latest_sfda_expiry": "2029-11-15"
+  },
+  {
+   "slug": "medplus",
+   "name": "MEDPLUS",
+   "entity": "confirmed",
+   "whx2027": null,
+   "categories": [
+    "敷料/防护",
+    "手术器械",
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "400249"
+   ],
+   "latest_sfda_expiry": "2022-12-23"
+  },
+  {
+   "slug": "micro-tech-nanjing",
+   "name": "MICRO-TECH (NANJING) CO., LTD",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "介入/心血管",
+    "检验通用试剂/耗材",
+    "病理/免疫组化",
+    "注射/穿刺/导管",
+    "手术器械",
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400579"
+   ],
+   "latest_sfda_expiry": "2029-08-18"
+  },
+  {
+   "slug": "microport",
+   "name": "MICROPORT",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [
+    "骨科/植入物",
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400034",
+    "400105",
+    "400982",
+    "401469"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "mindray",
+   "name": "MINDRAY",
+   "entity": "pending",
+   "whx2027": null,
+   "categories": [
+    "生化",
+    "腔镜/内镜",
+    "检验通用试剂/耗材",
+    "监护/生命支持",
+    "手术器械",
+    "血球",
+    "介入/心血管"
+   ],
+   "suppliers": [
+    "400008",
+    "400075"
+   ],
+   "latest_sfda_expiry": "2027-04-04"
+  },
+  {
+   "slug": "mole-jiangsu-mole-bioscience",
+   "name": "(MOLE) JIANGSU MOLE BIOSCIENCE CO.LTD",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [
+    "400890"
+   ],
+   "latest_sfda_expiry": "2027-06-26"
+  },
+  {
+   "slug": "mpack",
+   "name": "MPACK",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "消毒供应/包装",
+    "检验通用试剂/耗材",
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400214"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "nanjing-asn-medical-technology",
+   "name": "Nanjing ASN Medical Technology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "康复/压力衣"
+   ],
+   "suppliers": [
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "nanjing-eco-microwave-system",
+   "name": "NANJING ECO MICROWAVE SYSTEM CO., LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400209"
+   ],
+   "latest_sfda_expiry": "2027-01-04"
+  },
+  {
+   "slug": "nanjing-king-friend-biochemical-pharmace",
+   "name": "NANJING KING FRIEND BIOCHEMICAL PHARMACE",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "nanjing-longitude-and-weft-line-medical",
+   "name": "Nanjing Longitude and Weft Line Medical",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "消毒供应/包装",
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "nanjing-shouliang-med-technology",
+   "name": "Nanjing ShouLiang-med Technology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400562"
+   ],
+   "latest_sfda_expiry": "2029-08-18"
+  },
+  {
+   "slug": "nantong-filterbio-membrane",
+   "name": "Nantong FilterBio Membrane Co.,Ltd",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400154"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "nantong-sis-filter",
+   "name": "Nantong Sis-Filter Co., Ltd",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400154"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "ningbo-boyue-medical-technology",
+   "name": "Ningbo Boyue Medical Technology Co. Ltd.",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "消毒供应/包装",
+    "手术器械"
+   ],
+   "suppliers": [
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "ningbo-boyue-plastic-industry-technology",
+   "name": "Ningbo Boyue Plastic Industry Technology",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "ningbo-david",
+   "name": "NINGBO DAVID",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": "2027-05-11"
+  },
+  {
+   "slug": "ningbo-great-mountain-medical-instrument",
+   "name": "NINGBO GREAT MOUNTAIN MEDICAL INSTRUMENT",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "401087"
+   ],
+   "latest_sfda_expiry": "2029-03-12"
+  },
+  {
+   "slug": "ningbo-greetmed-medical-instruments",
+   "name": "Ningbo Greetmed Medical Instruments Co.,",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "消毒供应/包装",
+    "耳鼻喉/气道",
+    "监护/生命支持",
+    "检验通用试剂/耗材",
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400217",
+    "400482",
+    "400529",
+    "400675",
+    "400720"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "ningbo-ing-tiger-crafts",
+   "name": "NINGBO ING TIGER CRAFTS CO.,LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "手术器械"
+   ],
+   "suppliers": [
+    "401368"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "ningbo-luke-medical-devices",
+   "name": "Ningbo Luke Medical Devices Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "耳鼻喉/气道",
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400877",
+    "401324",
+    "401679"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "ningbo-maxsecurity-imp-exp",
+   "name": "NINGBO MAXSECURITY IMP AND EXP CO LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "401168"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "ningbo-seasight-medical-instruments",
+   "name": "NINGBO SEASIGHT MEDICAL INSTRUMENTS CO.,",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "检验通用试剂/耗材",
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400228",
+    "400529"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "ningbo-shengyurui-medical-appliances",
+   "name": "Ningbo Shengyurui Medical Appliances Co.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400381",
+    "401608"
+   ],
+   "latest_sfda_expiry": "2029-02-15"
+  },
+  {
+   "slug": "ningbo-sintrue-medical-instrument-l",
+   "name": "Ningbo Sintrue Medical Instrument Co., L",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "检验通用试剂/耗材",
+    "病理/免疫组化",
+    "注射/穿刺/导管",
+    "消毒供应/包装",
+    "分子/核酸",
+    "骨科/植入物"
+   ],
+   "suppliers": [
+    "401318"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "ningbo-suncity-package",
+   "name": "Ningbo Suncity Package Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400154"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "ningbo-tianbo-first-aid-product",
+   "name": "NINGBO TIANBO FIRST AID PRODUCT CO",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400720"
+   ],
+   "latest_sfda_expiry": "2029-06-18"
+  },
+  {
+   "slug": "ningbo-verykind-medical-device",
+   "name": "Ningbo Verykind Medical Device Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜",
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "400726"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "panther",
+   "name": "PANTHER",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "缝合/吻合器",
+    "检验通用试剂/耗材",
+    "腔镜/内镜"
+   ],
+   "suppliers": [
+    "400562"
+   ],
+   "latest_sfda_expiry": "2029-10-19"
+  },
+  {
+   "slug": "qingdao-dmd-medical-technology",
+   "name": "QINGDAO DMD MEDICAL TECHNOLOGY CO",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "缝合/吻合器",
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400582"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "qingdao-maxwell-industry",
+   "name": "QINGDAO MAXWELL INDUSTRY CO",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400217"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "qingdao-xiaozhengxiong-textile-technology",
+   "name": "QINGDAO XIAOZHENGXIONG TEXTILE TECHNOLOGY CO LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "401168"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "seasight-ningbo-mflab-medical",
+   "name": "SEASIGHT-NINGBO MFLAB MEDICAL",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400529"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shanchuan-jiangsu-kangbao-medical-equipment",
+   "name": "Shanchuan Group / Jiangsu Kangbao Medical Equipment Co., Ltd.",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管",
+    "消毒供应/包装"
+   ],
+   "suppliers": [
+    "400544"
+   ],
+   "latest_sfda_expiry": "2027-08-14"
+  },
+  {
+   "slug": "shandong-intco-medical-products",
+   "name": "SHANDONG INTCO MEDICAL PRODUCTS CO., LTD",
+   "entity": "confirmed",
+   "whx2027": null,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400482"
+   ],
+   "latest_sfda_expiry": "2027-10-11"
+  },
+  {
+   "slug": "shandong-lianfa-medical-plastic-products",
+   "name": "Shandong Lianfa Medical Plastic Products Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400154"
+   ],
+   "latest_sfda_expiry": "2029-07-12"
+  },
+  {
+   "slug": "shandong-wego-ruisheng",
+   "name": "Shandong Wego Ruisheng",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "402022"
+   ],
+   "latest_sfda_expiry": "2029-02-04"
+  },
+  {
+   "slug": "shandong-weigao-blood-purification-produ",
+   "name": "Shandong Weigao Blood Purification Produ",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "透析/CRRT",
+    "消毒供应/包装"
+   ],
+   "suppliers": [
+    "401049"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shanghai-channelmed-import-export",
+   "name": "Shanghai Channelmed Import & Export Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管",
+    "消毒供应/包装"
+   ],
+   "suppliers": [
+    "400482"
+   ],
+   "latest_sfda_expiry": "2027-11-23"
+  },
+  {
+   "slug": "shanghai-henlius-biopharmaceutical",
+   "name": "SHANGHAI HENLIUS BIOPHARMACEUTICAL CO",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shanghai-hxrt-md",
+   "name": "SHANGHAI HXRT MD CO LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400154"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shanghai-kindly-medical-instruments-comp",
+   "name": "SHANGHAI KINDLY MEDICAL INSTRUMENTS COMP",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400509"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shanghai-kinmed-import-export",
+   "name": "Shanghai Kinmed Import and Export Co Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "注射/穿刺/导管",
+    "敷料/防护",
+    "骨科/植入物"
+   ],
+   "suppliers": [
+    "400293",
+    "400418",
+    "400482",
+    "400529",
+    "401297"
+   ],
+   "latest_sfda_expiry": "2028-10-17"
+  },
+  {
+   "slug": "shaoxing-carere-medical-appliance-co",
+   "name": "Shaoxing Carere Medical Appliance Co",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "监护/生命支持",
+    "注射/穿刺/导管",
+    "耳鼻喉/气道"
+   ],
+   "suppliers": [
+    "400312",
+    "400544"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "shenyang-roundfin-technology",
+   "name": "SHENYANG ROUNDFIN TECHNOLOGY CO., LTD",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400418"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shenzhen-coreray-technology",
+   "name": "Shenzhen Coreray Technology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "耳鼻喉/气道"
+   ],
+   "suppliers": [
+    "400413"
+   ],
+   "latest_sfda_expiry": "2027-06-11"
+  },
+  {
+   "slug": "shenzhen-enmind-medical-instrument",
+   "name": "Shenzhen Enmind Medical Instrument",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "腔镜/内镜",
+    "检验通用试剂/耗材",
+    "监护/生命支持",
+    "消毒供应/包装",
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400544",
+    "400562",
+    "400786"
+   ],
+   "latest_sfda_expiry": "2029-07-25"
+  },
+  {
+   "slug": "shenzhen-fumingwei-industrial",
+   "name": "Shenzhen Fumingwei Industrial Co., Ltd",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shenzhen-purwell-medical-technology",
+   "name": "Shenzhen Purwell Medical Technology Co.,",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜"
+   ],
+   "suppliers": [
+    "401373"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shenzhen-rising-medical",
+   "name": "SHENZHEN RISING MEDICAL CO., LTD",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "康复/压力衣"
+   ],
+   "suppliers": [
+    "400211",
+    "400798"
+   ],
+   "latest_sfda_expiry": "2026-10-19"
+  },
+  {
+   "slug": "shenzhen-techdow-pharmaceutical",
+   "name": "SHENZHEN TECHDOW PHARMACEUTICAL CO.,",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shenzhen-vinner-health-products",
+   "name": "SHENZHEN VINNER HEALTH PRODUCTS CO.",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "消毒供应/包装"
+   ],
+   "suppliers": [
+    "400293"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shenzhen-zoweetek-electronics",
+   "name": "Shenzhen Zoweetek Electronics Limited",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400413"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "snibe",
+   "name": "Snibe Co., Ltd.",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [
+    "生化",
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400609"
+   ],
+   "latest_sfda_expiry": "2027-05-23"
+  },
+  {
+   "slug": "sterivic-medical",
+   "name": "Sterivic Medical Co. Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "消毒供应/包装",
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400149",
+    "400211",
+    "400482",
+    "400544"
+   ],
+   "latest_sfda_expiry": "2029-06-27"
+  },
+  {
+   "slug": "sunkiss-healthcare-zhejiang",
+   "name": "Sunkiss Healthcare (zhejiang) co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400539"
+   ],
+   "latest_sfda_expiry": "2027-01-29"
+  },
+  {
+   "slug": "sunny-medical-device-shenzhen",
+   "name": "Sunny Medical Device (Shenzhen) Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400492"
+   ],
+   "latest_sfda_expiry": "2028-03-29"
+  },
+  {
+   "slug": "surgaid-medical-xiamen",
+   "name": "Surgaid Medical Xiamen Co Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "骨科/植入物",
+    "腔镜/内镜"
+   ],
+   "suppliers": [
+    "400562"
+   ],
+   "latest_sfda_expiry": "2029-09-27"
+  },
+  {
+   "slug": "suzhou-hengxiang-i-e",
+   "name": "Suzhou Hengxiang I/E Co.,Ltd.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "消毒供应/包装",
+    "监护/生命支持",
+    "敷料/防护",
+    "介入/心血管",
+    "手术器械",
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400413"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "suzhou-leapmed-healthcare",
+   "name": "SUZHOU LEAPMED HEALTHCARE CORPORATION (“",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "手术器械"
+   ],
+   "suppliers": [
+    "401802"
+   ],
+   "latest_sfda_expiry": "2027-09-10"
+  },
+  {
+   "slug": "suzhou-silvan-medical-device",
+   "name": "Suzhou Silvan Medical Device Co,. Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "401575"
+   ],
+   "latest_sfda_expiry": "2027-08-16"
+  },
+  {
+   "slug": "suzhou-union-biopharm",
+   "name": "- Suzhou Union Biopharm Co.Ltd",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "systems-shenzhen",
+   "name": "Systems(ShenZhen) Co.,",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "腔镜/内镜"
+   ],
+   "suppliers": [
+    "400190",
+    "401373"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "tianjin-jinteng-experiment-equipment",
+   "name": "Tianjin Jinteng Experiment Equipment Co.",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400249"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "tianjin-medis-medical-devices",
+   "name": "TIANJIN MEDIS MEDICAL DEVICES CO., LTD",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400129"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "tianjin-plastics-research-institute",
+   "name": "TIANJIN PLASTICS RESEARCH INSTITUTE CO.,",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "注射/穿刺/导管",
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400211"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "unimicro-medical-systems-shenzhen",
+   "name": "Unimicro Medical Systems(ShenZhen) Co.,",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "腔镜/内镜",
+    "检验通用试剂/耗材",
+    "手术器械",
+    "注射/穿刺/导管",
+    "介入/心血管"
+   ],
+   "suppliers": [
+    "400190",
+    "401373"
+   ],
+   "latest_sfda_expiry": "2029-10-13"
+  },
+  {
+   "slug": "vhmed-nantong",
+   "name": "VHMED(NANTONG)CO.LTD",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "检验通用试剂/耗材",
+    "腔镜/内镜"
+   ],
+   "suppliers": [
+    "400726"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "well-care-wuhan-medical-technology",
+   "name": "Well Care (Wuhan) Medical Technology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400217"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "well-lead",
+   "name": "WELL LEAD",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "401168",
+    "401802"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "wuhan-fine-biotech",
+   "name": "Wuhan Fine Biotech Co., Ltd.",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "病理/免疫组化"
+   ],
+   "suppliers": [
+    "400611"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "wuhan-pioon-tech",
+   "name": "WUHAN PIOON TECH.CO.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "400798"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "wuxi-nest",
+   "name": "Wuxi Nest",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "检验通用试剂/耗材",
+    "分子/核酸"
+   ],
+   "suppliers": [
+    "400909"
+   ],
+   "latest_sfda_expiry": "2020-12-23"
+  },
+  {
+   "slug": "wuxi-vision-pro",
+   "name": "Wuxi Vision Pro LTD.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "眼科"
+   ],
+   "suppliers": [
+    "401250"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "wuxi-yushou-medical-appliances",
+   "name": "WUXI YUSHOU MEDICAL APPLIANCES CO., LTD.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400544"
+   ],
+   "latest_sfda_expiry": "2029-01-19"
+  },
+  {
+   "slug": "yangzhou-super-union-med-mater",
+   "name": "YANGZHOU SUPER UNION MED MATER",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400482"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "yangzhou-superunion-import-export",
+   "name": "YANGZHOU SUPERUNION IMPORT AND EXPORT",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "检验通用试剂/耗材",
+    "消毒供应/包装"
+   ],
+   "suppliers": [
+    "400574"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "yichang-humanwell",
+   "name": "YICHANG HUMANWELL",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "zhejiang-alwsci-technologies",
+   "name": "Zhejiang ALWSCI Technologies Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "骨科/植入物"
+   ],
+   "suppliers": [
+    "400154"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "zhejiang-curaway-medical-technoloy",
+   "name": "ZHEJIANG CURAWAY MEDICAL TECHNOLOY",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "402023"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "zhejiang-gongdong-medical-technology",
+   "name": "Zhejiang Gongdong Medical Technology Co.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "400529"
+   ],
+   "latest_sfda_expiry": "2023-05-09"
+  },
+  {
+   "slug": "zhejiang-haisheng-medical-device",
+   "name": "zhejiang haisheng medical device co . Lt",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "监护/生命支持"
+   ],
+   "suppliers": [
+    "400732"
+   ],
+   "latest_sfda_expiry": "2028-05-08"
+  },
+  {
+   "slug": "zhejiang-kmjk-medical-device",
+   "name": "ZHEJIANG KMJK MEDICAL DEVICE CO;LTD,",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "骨科/植入物"
+   ],
+   "suppliers": [
+    "400216"
+   ],
+   "latest_sfda_expiry": "2027-08-10"
+  },
+  {
+   "slug": "zhejiang-longterm-medical-technology",
+   "name": "ZHEJIANG LONGTERM MEDICAL TECHNOLOGY CO.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "敷料/防护"
+   ],
+   "suppliers": [
+    "400482"
+   ],
+   "latest_sfda_expiry": "2029-11-24"
+  },
+  {
+   "slug": "zhejiang-mediunion",
+   "name": "Zhejiang Mediunion",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "401244"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "zhejiang-orient-gene-biotech",
+   "name": "ZHEJIANG ORIENT GENE BIOTECH CO., LTD",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400711"
+   ],
+   "latest_sfda_expiry": "2029-04-04"
+  },
+  {
+   "slug": "zhejiang-ue-medical",
+   "name": "Zhejiang UE Medical Corp.",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400530"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "zhengzhou-diall-medical-technology",
+   "name": "Zhengzhou DIALL Medical Technology Co.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [],
+   "suppliers": [
+    "400293"
+   ],
+   "latest_sfda_expiry": "2027-05-04"
+  },
+  {
+   "slug": "zhengzhou-longhui-electromechanical-equi",
+   "name": "Zhengzhou Longhui Electromechanical Equi",
+   "entity": "pending",
+   "whx2027": false,
+   "categories": [
+    "检验通用试剂/耗材"
+   ],
+   "suppliers": [
+    "400249"
+   ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "zhuhai-keyu-biological",
+   "name": "ZHUHAI KEYU BIOLOGICAL",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [
+    "400075"
+   ],
+   "latest_sfda_expiry": "2029-04-30"
+  },
+  {
+   "slug": "zhuhai-pusen-medical-tech",
+   "name": "ZHUHAI PUSEN MEDICAL TECH.CO",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "注射/穿刺/导管"
+   ],
+   "suppliers": [
+    "401610"
+   ],
+   "latest_sfda_expiry": "2029-11-16"
+  },
+  {
+   "slug": "zibo-qichuang-medical-products",
+   "name": "ZIBO QICHUANG MEDICAL PRODUCTS CO., LTD.",
+   "entity": "confirmed",
+   "whx2027": false,
+   "categories": [
+    "耳鼻喉/气道"
+   ],
+   "suppliers": [
+    "400670",
+    "401368"
+   ],
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "zybio",
+   "name": "Zybio INC.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [
+    "分子/核酸"
+   ],
+   "suppliers": [
+    "400180"
+   ],
+   "latest_sfda_expiry": "2028-07-21"
+  }
+ ]
+}

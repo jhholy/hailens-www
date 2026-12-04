@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methodology: how the registry records are collected</title>
+<meta name="description" content="Sources, matching rules, coverage limits and update schedule behind every registry page, including the WHX 2027 column and the NUPCO award-row convention.">
+<link rel="canonical" href="https://hailenslab.com/registry/methodology/">
+
+<script src="/assets/hl-analytics.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Methodology: how the registry records are collected", "dateModified": "2026-12-04", "publisher": {"@type": "Organization", "name": "HaiLens"}}</script>
+<style>
+:root{--ink:#101418;--mut:#5b6670;--line:#dfe4e8;--bg:#fbfcfd;--accent:#0b5fa5;--ok:#1c7c54;--warn:#9a5b00;--bad:#a3242c}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line);background:#fff}
+header.top .wrap{display:flex;gap:16px;align-items:baseline;padding:14px 20px;flex-wrap:wrap}
+header.top a{color:var(--ink);text-decoration:none;font-weight:600}
+header.top nav a{color:var(--mut);font-weight:400;margin-right:14px;font-size:14px}
+h1{font-size:28px;line-height:1.25;margin:28px 0 6px}
+h2{font-size:19px;margin:30px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.sub{color:var(--mut);margin:0 0 18px}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12.5px;border:1px solid var(--line);background:#fff;color:var(--mut)}
+.pill.ok{color:var(--ok);border-color:#bfe0d0;background:#f2faf6}.pill.warn{color:var(--warn);border-color:#ecd9b5;background:#fdf8ee}
+.pill.bad{color:var(--bad);border-color:#ecc9cb;background:#fdf2f2}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:#fff}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:13px;text-transform:none}
+.rec{border:1px solid var(--line);background:#fff;border-radius:8px;padding:14px 16px;margin:10px 0}
+.rec .meta{color:var(--mut);font-size:13px}
+.note{color:var(--mut);font-size:14px}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:14px;color:var(--accent);text-decoration:none;background:#fff}
+form.alert{border:1px solid var(--line);background:#fff;border-radius:8px;padding:16px;margin:14px 0}
+input[type=email],input[type=search],select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:#fff}
+button{font:inherit;padding:8px 14px;border:1px solid #0b5fa5;border-radius:6px;background:#0b5fa5;color:#fff;cursor:pointer}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.tabs button{background:#fff;color:var(--ink);border-color:var(--line)}
+.tabs button[aria-selected=true]{background:#0b5fa5;color:#fff;border-color:#0b5fa5}
+[role=tabpanel][hidden]{display:none}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0;color:var(--mut);font-size:13.5px}
+.stack{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+a{color:var(--accent)}
+code{font-size:13px;background:#f1f4f6;padding:1px 5px;border-radius:4px}
+</style>
+</head><body>
+<header class="top"><div class="wrap">
+<a href="/">HaiLens</a>
+<nav><a href="/registry/">Registry</a><a href="/registry/methodology/">Methodology</a></nav>
+</div></header>
+<main class="wrap">
+<h1>Methodology</h1>
+<p>Data date 2026-12-04. Four official registers, one NUPCO dataset, one exhibitor directory. Every field on a
+manufacturer page links to the page it was copied from; nothing is inferred from another source.</p>
+<h2>Sources</h2>
+<ul>
+<li>United States: <a href="https://api.fda.gov/device/registrationlisting.json">openFDA device registration and
+listing</a> and <a href="https://api.fda.gov/device/510k.json">openFDA 510(k)</a>.</li>
+<li>European Union: <a href="https://api.datalake.sante.service.ec.europa.eu/eudamed/actors?api-version=v1.0&amp;format=json&amp;ACT_COUNTRY_ISO2_CODE=CN">EUDAMED actor register</a>
+(public API). The device and certificate modules are not exposed on the public API.</li>
+<li>China: <a href="https://datasearch.nmpa.gov.cn/datasearch/search-result.html">NMPA data search</a> and
+<a href="https://udi.nmpa.gov.cn/search.html">NMPA UDI database</a>.</li>
+<li>Saudi Arabia: <a href="https://www.sfda.gov.sa/en/medical-equipment-list">SFDA medical device listing</a>
+(main site) with the backing search service at <a href="https://oldsfda.sfda.gov.sa/GetMedicalEquipmentsSearch2.php">oldsfda.sfda.gov.sa</a>.</li>
+<li>NUPCO award tables: the published award notices, versioned PRELIM / FINAL. The two versions of one award
+are never added together. For NPT0014/25 only the PRELIM version is used.</li>
+<li>WHX 2027: the official exhibitor directory at
+<a href="https://connections.whxevents.com/widget/event/world-healthcare-week-2027/exhibitors/RXZlbnRWaWV3XzI2NTkzNDU=">connections.whxevents.com</a>
+(Swapcard, anonymous query). Each manufacturer is searched by its name forms on the data date.</li>
+<li>Warning lists: TÜV SÜD certificate-misuse notices, Romania NAMMDR notices, Spain AEMPS device notices.</li>
+</ul>
+<h2>What "Not found" means</h2>
+<p>Not found means the register was queried on the data date with the manufacturer's name forms and returned no
+record that matches this legal entity. The page lists every place that was checked, with the query string and
+the query result. A register that could not be queried is shown as Source unavailable, never as Not found.</p>
+<h2>Coverage and blind spots</h2>
+<ul>
+<li>US registration is annual: the listing shows a registration expiry year, not a day-level date.</li>
+<li>510(k) clearances carry no expiry field. EUDAMED actor entries carry no expiry field; the certificate and
+device modules are not public.</li>
+<li>SFDA listing records carry the expiry date and the status text exactly as published; where the status text
+says the record is in force but the expiry date on record has passed, both are shown and the conflict is flagged
+in the page body. The status is never rewritten.</li>
+<li>The NMPA search endpoint and the NMPA UDI database block automated queries from our network; those rows say
+Source unavailable rather than Not found.</li>
+</ul>
+<h2>Matching rules</h2>
+<p>A record is attached to a manufacturer only when the holder name on the record shares the distinctive name
+tokens of this legal entity and carries a second identifier (registration number, SRN, FEI, listing number or
+address). Where two registers publish different addresses for the same name with no relocation document, the
+record is excluded and the exclusion is listed on the page. One official record is never attached to two
+manufacturers; when a record genuinely covers two entities, both pages say so and give the shared note.</p>
+<h2>Categories</h2>
+<p>Category is assigned by a fixed keyword rule applied to the NUPCO item description, then shown per
+manufacturer with the number of award rows in each category. A category page lists every confirmed manufacturer
+with at least one award row in that category. The rule is deterministic; when it misclassifies an item, the
+correction is recorded against the award row and disclosed on the page.</p>
+<h2>NUPCO convention</h2>
+<p>An award row under a supplier number does not show who holds the SFDA authorized representative licence, or
+any agency or distribution agreement. Row counts are award-table rows, not units, not revenue.</p>
+<h2>Updates</h2>
+<p>The registry is refreshed weekly. Each manufacturer page shows the date its four register lookups ran; each
+warning-list check shows its own date.</p>
+<h2>Publisher</h2>
+<p>Published by Hongyi Ji, HaiLens · <a href="mailto:hji@hailenslab.com">hji@hailenslab.com</a>.
+Corrections: send the official document number and the register URL.</p>
+</main>
+<footer><div class="wrap">
+<p>HaiLens registry · publisher Hongyi Ji · <a href="mailto:hji@hailenslab.com">hji@hailenslab.com</a> ·
+<a href="/registry/methodology/">How this data is collected and checked</a></p>
+<p>Every fact on these pages links to the official record it came from. Names, numbers and dates are copied
+from the registers; nothing is inferred.</p>
+</div></footer></body></html>
