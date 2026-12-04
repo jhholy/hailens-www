@@ -7,69 +7,73 @@
 
 <script src="/assets/hl-analytics.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Jiangsu Mole Bioscience Co., Ltd (MOLE) — Saudi, FDA, EU and NMPA record check", "dateModified": "2026-12-04", "publisher": {"@type": "Organization", "name": "HaiLens"}}</script>
+<link rel="stylesheet" href="/assets/style.css">
 <style>
-:root{--ink:#101418;--mut:#5b6670;--line:#dfe4e8;--bg:#fbfcfd;--accent:#0b5fa5;--ok:#1c7c54;--warn:#9a5b00;--bad:#a3242c}
-*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header.top{border-bottom:1px solid var(--line);background:#fff}
-header.top .wrap{display:flex;gap:16px;align-items:baseline;padding:14px 20px;flex-wrap:wrap}
-header.top a{color:var(--ink);text-decoration:none;font-weight:600}
-header.top nav a{color:var(--mut);font-weight:400;margin-right:14px;font-size:14px}
-h1{font-size:28px;line-height:1.25;margin:28px 0 6px}
-h2{font-size:19px;margin:30px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
-.sub{color:var(--mut);margin:0 0 18px}
-.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12.5px;border:1px solid var(--line);background:#fff;color:var(--mut)}
-.pill.ok{color:var(--ok);border-color:#bfe0d0;background:#f2faf6}.pill.warn{color:var(--warn);border-color:#ecd9b5;background:#fdf8ee}
-.pill.bad{color:var(--bad);border-color:#ecc9cb;background:#fdf2f2}
-table{border-collapse:collapse;width:100%;font-size:14.5px;background:#fff}
-th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:600;color:var(--mut);font-size:13px;text-transform:none}
-.rec{border:1px solid var(--line);background:#fff;border-radius:8px;padding:14px 16px;margin:10px 0}
-.rec .meta{color:var(--mut);font-size:13px}
-.note{color:var(--mut);font-size:14px}
+:root{--ink:#10161A;--ink2:#4A5158;--ink3:#8A8F8C;--paper:#F4F2ED;--paper-hi:#FBFAF7;
+--rule:#D5D1C6;--accent:#14504B;--alert:#B4501E;--ok:#14504B;--warn:#B4501E}
+body{background:var(--paper);color:var(--ink)}
+main.wrap{padding-bottom:40px}
+p{margin:0 0 12px}
+h1{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.3;margin:26px 0 6px}
+h2{font-family:var(--sans);font-weight:600;font-size:18px;margin:28px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.sub{color:var(--ink2);margin:0 0 16px}
+.pill{display:inline-block;padding:2px 9px;border-radius:2px;font-size:12.5px;border:1px solid var(--rule);
+background:var(--paper-hi);color:var(--ink2);letter-spacing:.02em}
+.pill.ok{color:var(--accent);border-color:#B9CECB;background:#EFF4F2}
+.pill.warn{color:var(--alert);border-color:#E3C4B2;background:#FBF2EC}
+.pill.bad{color:var(--alert);border-color:#E3C4B2;background:#FBF2EC}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:var(--paper-hi)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--paper-hi)}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--ink3);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.rec{border:1px solid var(--rule);background:var(--paper-hi);padding:14px 16px;margin:10px 0}
+.rec .meta{color:var(--ink2);font-size:13px}
+.note{color:var(--ink2);font-size:14px}
+.legend{color:var(--ink3);font-size:13.5px;margin:8px 0 0}
 .chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.chips li a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:14px;color:var(--accent);text-decoration:none;background:#fff}
-form.alert{border:1px solid var(--line);background:#fff;border-radius:8px;padding:16px;margin:14px 0}
-input[type=email],input[type=search],select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:#fff}
-button{font:inherit;padding:8px 14px;border:1px solid #0b5fa5;border-radius:6px;background:#0b5fa5;color:#fff;cursor:pointer}
+.chips li a{display:inline-block;border:1px solid var(--rule);padding:4px 11px;font-size:14px;color:var(--accent);
+text-decoration:none;background:var(--paper-hi)}
+.chips li a:hover{border-color:var(--accent)}
+form.alert{border:1px solid var(--rule);background:var(--paper-hi);padding:16px;margin:14px 0}
+input[type=email],input[type=search],select{font:inherit;padding:8px 10px;border:1px solid var(--rule);
+background:var(--paper-hi);color:var(--ink)}
+button{font:inherit;padding:8px 14px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+button:hover{background:var(--accent);border-color:var(--accent)}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
-.tabs button{background:#fff;color:var(--ink);border-color:var(--line)}
-.tabs button[aria-selected=true]{background:#0b5fa5;color:#fff;border-color:#0b5fa5}
+.tabs button{background:var(--paper-hi);color:var(--ink);border-color:var(--rule)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 [role=tabpanel][hidden]{display:none}
-footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0;color:var(--mut);font-size:13.5px}
-.stack{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-a{color:var(--accent)}
-code{font-size:13px;background:#f1f4f6;padding:1px 5px;border-radius:4px}
-.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:8px;background:#fff}
-.tablewrap table{border:0}
-.glance{border:1px solid var(--line);background:#fff;border-radius:8px;padding:14px 16px;margin:14px 0}
+.glance{border:1px solid var(--rule);background:var(--paper-hi);padding:14px 16px;margin:14px 0}
 .glance dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}
-.glance dt{color:var(--mut);font-size:14px}
+.glance dt{color:var(--ink3);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
 .glance dd{margin:0;font-size:15px}
-.legend{color:var(--mut);font-size:13.5px;margin:8px 0 0}
+main a{color:var(--accent)}
+code{font-size:13px;background:#EDEAE2;padding:1px 5px}
 @media (max-width:700px){
-  .wrap{padding:0 14px}
-  h1{font-size:23px;margin-top:20px}
-  h2{font-size:17px;margin-top:24px}
-  header.top .wrap{padding:12px 14px;gap:10px}
-  header.top nav a{margin-right:10px;font-size:13px}
+  h1{font-size:24px;margin-top:18px}
+  h2{font-size:16.5px;margin-top:22px}
   .glance dl{grid-template-columns:1fr;gap:2px 0}
   .glance dt{margin-top:6px}
-  table{font-size:13.5px}
-  th,td{padding:8px}
+  table{font-size:13.5px} th,td{padding:8px}
   .tabs button{font-size:13px;padding:7px 10px}
   input[type=search],select{width:100%}
   .tablewrap{max-width:100%}
-  .tablewrap th:first-child,.tablewrap td:first-child{position:sticky;left:0;background:#fff;z-index:1;box-shadow:1px 0 0 var(--line)}
-  .chips li a{font-size:13px}
-  .rec{padding:12px}
+  .tablewrap th:first-child,.tablewrap td:first-child{position:sticky;left:0;background:var(--paper-hi);z-index:1;
+  box-shadow:1px 0 0 var(--rule)}
 }
 </style>
 </head><body>
-<header class="top"><div class="wrap">
-<a href="/en/">HaiLens</a>
-<nav><a href="/registry/">Registry</a><a href="/registry/methodology/">Methodology</a><a href="/">中文</a></nav>
-</div></header>
+<header class="wrap top">
+<a class="brand" href="/en/">
+<img src="/assets/logo/hailens_mark_small.svg" width="30" height="30" alt="" aria-hidden="true">
+<span class="lockup"><span class="name">HaiLens</span><span class="tagline">Saudi channel research</span></span>
+</a>
+<nav class="nav" aria-label="Main">
+<a href="/registry/">Registry</a><a href="/registry/methodology/">Methodology</a>
+<a href="/" hreflang="zh-CN" lang="zh-CN">中文</a>
+</nav>
+<a class="mail" href="mailto:hji@hailenslab.com"><span class="mail-lbl">Contact</span> hji@hailenslab.com</a>
+</header>
 <main class="wrap">
 <h1>Jiangsu Mole Bioscience Co., Ltd (MOLE)</h1>
 <p class="sub">identity confirmed · last checked 2026-12-04</p>
@@ -83,9 +87,9 @@ code{font-size:13px;background:#f1f4f6;padding:1px 5px;border-radius:4px}
 <input id="em-mole-jiangsu-mole-bioscience" type="email" name="email" placeholder="you@hospital.example" required>
 <button type="submit">Keep me posted</button></div>
 </form><h2>Something wrong on this page?</h2><p>If you are this manufacturer or its authorized representative and a record is missing or attached to the wrong entity, <a href="mailto:hji@hailenslab.com?subject=Claim%20registry%20page%20mole-jiangsu-mole-bioscience">claim this page</a> and send the official document number. Corrections are checked against the register before the page changes.</p><p class="note">How these records are collected and matched: <a href="/registry/methodology/">methodology</a>.</p></main>
-<footer><div class="wrap">
-<p>HaiLens registry · publisher Hongyi Ji · <a href="mailto:hji@hailenslab.com">hji@hailenslab.com</a> ·
-<a href="/registry/methodology/">How this data is collected and checked</a></p>
-<p>Every fact on these pages links to the official record it came from. Names, numbers and dates are copied
-from the registers; nothing is inferred.</p>
-</div></footer></body></html>
+<footer class="wrap foot">
+<div class="l"><a href="/registry/">Registry</a> · <a href="/registry/methodology/">Methodology</a></div>
+<div class="l">Names, numbers and dates are copied from the registers; every line links to the official record.</div>
+<div class="r">Published by Hongyi Ji · <a href="mailto:hji@hailenslab.com">hji@hailenslab.com</a> ·
+<a href="/en/" hreflang="en">English</a> · © 2026 HaiLens</div>
+</footer></body></html>
