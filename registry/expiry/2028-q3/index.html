@@ -16,51 +16,51 @@ main.wrap{padding-bottom:40px}
 p{margin:0 0 12px}
 h1{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.3;margin:26px 0 6px}
 h2{font-family:var(--sans);font-weight:600;font-size:18px;margin:28px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
-.sub{color:var(--ink2);margin:0 0 16px}
+.r-sub{color:var(--ink2);margin:0 0 16px}
 .nw{white-space:nowrap}
-.glance dd .nw{display:inline-block}
-.pill{display:inline-block;padding:2px 9px;border-radius:2px;font-size:12.5px;border:1px solid var(--rule);
+.r-glance dd .nw{display:inline-block}
+.r-pill{display:inline-block;padding:2px 9px;border-radius:2px;font-size:12.5px;border:1px solid var(--rule);
 background:var(--paper-hi);color:var(--ink2);letter-spacing:.02em}
-.pill.ok{color:var(--accent);border-color:#B9CECB;background:#EFF4F2}
-.pill.warn{color:var(--alert);border-color:#E3C4B2;background:#FBF2EC}
-.pill.bad{color:var(--alert);border-color:#E3C4B2;background:#FBF2EC}
-.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:var(--paper-hi)}
+.r-pill.ok{color:var(--accent);border-color:#B9CECB;background:#EFF4F2}
+.r-pill.warn{color:var(--alert);border-color:#E3C4B2;background:#FBF2EC}
+.r-pill.bad{color:var(--alert);border-color:#E3C4B2;background:#FBF2EC}
+.r-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:var(--paper-hi)}
 table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--paper-hi)}
 th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
 th{font-weight:600;color:var(--ink3);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.rec{border:1px solid var(--rule);background:var(--paper-hi);padding:14px 16px;margin:10px 0}
-.rec .meta{color:var(--ink2);font-size:13px}
-.note{color:var(--ink2);font-size:14px}
-.legend{color:var(--ink3);font-size:13.5px;margin:8px 0 0}
-.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.chips li a{display:inline-block;border:1px solid var(--rule);padding:4px 11px;font-size:14px;color:var(--accent);
+.r-rec{border:1px solid var(--rule);background:var(--paper-hi);padding:14px 16px;margin:10px 0}
+.r-rec .r-meta{color:var(--ink2);font-size:13px}
+.r-note{color:var(--ink2);font-size:14px}
+.r-legend{color:var(--ink3);font-size:13.5px;margin:8px 0 0}
+.r-chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.r-chips li a{display:inline-block;border:1px solid var(--rule);padding:4px 11px;font-size:14px;color:var(--accent);
 text-decoration:none;background:var(--paper-hi)}
-.chips li a:hover{border-color:var(--accent)}
+.r-chips li a:hover{border-color:var(--accent)}
 form.alert{border:1px solid var(--rule);background:var(--paper-hi);padding:16px;margin:14px 0}
 input[type=email],input[type=search],select{font:inherit;padding:8px 10px;border:1px solid var(--rule);
 background:var(--paper-hi);color:var(--ink)}
 button{font:inherit;padding:8px 14px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
 button:hover{background:var(--accent);border-color:var(--accent)}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
-.tabs button{background:var(--paper-hi);color:var(--ink);border-color:var(--rule)}
-.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.r-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.r-tabs button{background:var(--paper-hi);color:var(--ink);border-color:var(--rule)}
+.r-tabs button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 [role=tabpanel][hidden]{display:none}
-.glance{border:1px solid var(--rule);background:var(--paper-hi);padding:14px 16px;margin:14px 0}
-.glance dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}
-.glance dt{color:var(--ink3);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
-.glance dd{margin:0;font-size:15px}
+.r-glance{border:1px solid var(--rule);background:var(--paper-hi);padding:14px 16px;margin:14px 0}
+.r-glance dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}
+.r-glance dt{color:var(--ink3);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.r-glance dd{margin:0;font-size:15px}
 main a{color:var(--accent)}
 code{font-size:13px;background:#EDEAE2;padding:1px 5px}
 @media (max-width:700px){
   h1{font-size:24px;margin-top:18px}
   h2{font-size:16.5px;margin-top:22px}
-  .glance dl{grid-template-columns:1fr;gap:2px 0}
-  .glance dt{margin-top:6px}
+  .r-glance dl{grid-template-columns:1fr;gap:2px 0}
+  .r-glance dt{margin-top:6px}
   table{font-size:13.5px} th,td{padding:8px}
-  .tabs button{font-size:13px;padding:7px 10px}
+  .r-tabs button{font-size:13px;padding:7px 10px}
   input[type=search],select{width:100%}
-  .tablewrap{max-width:100%}
-  .tablewrap th:first-child,.tablewrap td:first-child{position:sticky;left:0;background:var(--paper-hi);z-index:1;
+  .r-tablewrap{max-width:100%}
+  .r-tablewrap th:first-child,.r-tablewrap td:first-child{position:sticky;left:0;background:var(--paper-hi);z-index:1;
   box-shadow:1px 0 0 var(--rule)}
 }
 </style>
@@ -79,7 +79,7 @@ code{font-size:13px;background:#EDEAE2;padding:1px 5px}
 <main class="wrap">
 <h1>Q3 2028 SFDA expiry: China manufacturers</h1>
 <p id="answer">As of 2026-12-05, 16 confirmed China-based manufacturers have an SFDA record expiring in Q3 2028.</p>
-<p class="note">Expiry dates come from the SFDA device listing; the official status text on each record is copied unchanged.</p><h2>Manufacturers on this page</h2><div id="list"><ul><li><a href="/registry/aidite-qinhuangdao-technology/">Aidite (qinhuangdao) Technology Co..</a> — ME0000001064SFDAA00020 — official status “Active”, expiry date on record 2028-09-18; ME0000001064SFDAA00021 — official status “Active”, expiry date on record 2028-09-18</li><li><a href="/registry/anqing-yipak-packaging-material/">Anqing Yipak Packaging Material Co., Ltd</a> — ME0000006300SFDAA00002 — official status “Active”, expiry date on record 2028-09-22; ME0000006300SFDAA00003 — official status “Active”, expiry date on record 2028-09-22; ME0000006300SFDAA00004 — official status “Active”, expiry date on record 2028-09-22; ME0000006300SFDAA00005 — official status “Active”, expiry date on record 2028-09-22 — and 16 more record(s) on this page</li><li><a href="/registry/apt-medical/">Apt Medical</a> — ME0000000552SFDAA00018 — official status “Active”, expiry date on record 2028-09-10; ME0000000552SFDAA00020 — official status “Active”, expiry date on record 2028-09-10</li><li><a href="/registry/assure-tech-hangzhou/">Assure Tech (Hangzhou) Co., Ltd</a> — ME0000001582SFDAA00002 — official status “Active”, expiry date on record 2028-07-24</li><li><a href="/registry/ave-science-technology/">Ave Science &amp; Technology Co., Ltd.</a> — ME0000002595SFDAA00007 — official status “Active”, expiry date on record 2028-09-14; ME0000002595SFDAA00008 — official status “Active”, expiry date on record 2028-09-14; ME0000002595SFDAA00009 — official status “Active”, expiry date on record 2028-09-14</li><li><a href="/registry/beijing-demax-medical-technology/">Beijing Demax Medical Technology Co., LT</a> — ME0000006269SFDAA00003 — official status “Active”, expiry date on record 2028-07-22</li><li><a href="/registry/beijing-taijieweiye-technology/">Beijing Taijieweiye Technology Co., Ltd</a> — ME0000005129SFDAA00020 — official status “Active”, expiry date on record 2028-07-02; ME0000005129SFDAA00872 — official status “Active”, expiry date on record 2028-07-02</li><li><a href="/registry/haian-medigauze/">Haian Medigauze Co., Ltd</a> — ME0000002004SFDAA00033 — official status “Active”, expiry date on record 2028-08-05; ME0000004300SFDAA00016 — official status “Active”, expiry date on record 2028-08-26</li><li><a href="/registry/hangzhou-kangji-medical-instrument/">Hangzhou Kangji Medical Instrument Co.,</a> — ME0000001522SFDAA00038 — official status “Active”, expiry date on record 2028-08-16; ME0000001522SFDAA00040 — official status “Active”, expiry date on record 2028-08-16</li><li><a href="/registry/hygeia-medical-kunshan/">Hygeia Medical (Kunshan) Co., Ltd.</a> — ME0000005396SFDAA00010 — official status “Active”, expiry date on record 2028-08-26</li><li><a href="/registry/igenesis-shanghai/">Igenesis (Shanghai) Co., Ltd</a> — ME0000000530SFDAA00084 — official status “Active”, expiry date on record 2028-09-10; ME0000000530SFDAA00039 — official status “Active”, expiry date on record 2028-08-14; ME0000000530SFDAA00086 — official status “Active”, expiry date on record 2028-08-14; ME0000000530SFDAA00087 — official status “Active”, expiry date on record 2028-08-14</li><li><a href="/registry/innolcon-medical-technology-suzhou/">Innolcon Medical Technology (Suzhou) Co., Ltd.</a> — ME0000014453SFDAA00024 — official status “Active”, expiry date on record 2028-08-26; ME0000014453SFDAA00025 — official status “Active”, expiry date on record 2028-08-26</li><li><a href="/registry/jiangsu-brightness-medical-device/">Jiangsu Brightness Medical Device Co.,Lt</a> — ME0000000115SFDAA01896 — official status “Active”, expiry date on record 2028-09-21</li><li><a href="/registry/shanghai-kinmed-import-export/">Shanghai Kinmed Import and Export Co., Ltd</a> — ME0000002566SFDAA00188 — official status “Active”, expiry date on record 2028-08-25; ME0000002566SFDAA00189 — official status “Active”, expiry date on record 2028-08-25; ME0000002566SFDAA00190 — official status “Active”, expiry date on record 2028-08-25</li><li><a href="/registry/zhejiang-longterm-medical-technology/">Zhejiang Longterm Medical Technology Co..</a> — ME0000012240SFDAA00052 — official status “Active”, expiry date on record 2028-08-06</li><li><a href="/registry/zybio/">Zybio INC.</a> — ME0000000486SFDAA00222 — official status “Active”, expiry date on record 2028-07-21; ME0000000486SFDAA00223 — official status “Active”, expiry date on record 2028-07-21; ME0000000486SFDAA00224 — official status “Active”, expiry date on record 2028-07-21</li></ul></div><p class="note">Full method, sources and blind spots: <a href="/registry/methodology/">methodology</a>.</p></main>
+<p class="r-note">Expiry dates come from the SFDA device listing; the official status text on each record is copied unchanged.</p><h2>Manufacturers on this page</h2><div id="list"><ul><li><a href="/registry/aidite-qinhuangdao-technology/">Aidite (qinhuangdao) Technology Co..</a> — ME0000001064SFDAA00020 — official status “Active”, expiry date on record 2028-09-18; ME0000001064SFDAA00021 — official status “Active”, expiry date on record 2028-09-18</li><li><a href="/registry/anqing-yipak-packaging-material/">Anqing Yipak Packaging Material Co., Ltd</a> — ME0000006300SFDAA00002 — official status “Active”, expiry date on record 2028-09-22; ME0000006300SFDAA00003 — official status “Active”, expiry date on record 2028-09-22; ME0000006300SFDAA00004 — official status “Active”, expiry date on record 2028-09-22; ME0000006300SFDAA00005 — official status “Active”, expiry date on record 2028-09-22 — and 16 more record(s) on this page</li><li><a href="/registry/apt-medical/">Apt Medical</a> — ME0000000552SFDAA00018 — official status “Active”, expiry date on record 2028-09-10; ME0000000552SFDAA00020 — official status “Active”, expiry date on record 2028-09-10</li><li><a href="/registry/assure-tech-hangzhou/">Assure Tech (Hangzhou) Co., Ltd</a> — ME0000001582SFDAA00002 — official status “Active”, expiry date on record 2028-07-24</li><li><a href="/registry/ave-science-technology/">Ave Science &amp; Technology Co., Ltd.</a> — ME0000002595SFDAA00007 — official status “Active”, expiry date on record 2028-09-14; ME0000002595SFDAA00008 — official status “Active”, expiry date on record 2028-09-14; ME0000002595SFDAA00009 — official status “Active”, expiry date on record 2028-09-14</li><li><a href="/registry/beijing-demax-medical-technology/">Beijing Demax Medical Technology Co., LT</a> — ME0000006269SFDAA00003 — official status “Active”, expiry date on record 2028-07-22</li><li><a href="/registry/beijing-taijieweiye-technology/">Beijing Taijieweiye Technology Co., Ltd</a> — ME0000005129SFDAA00020 — official status “Active”, expiry date on record 2028-07-02; ME0000005129SFDAA00872 — official status “Active”, expiry date on record 2028-07-02</li><li><a href="/registry/haian-medigauze/">Haian Medigauze Co., Ltd</a> — ME0000002004SFDAA00033 — official status “Active”, expiry date on record 2028-08-05; ME0000004300SFDAA00016 — official status “Active”, expiry date on record 2028-08-26</li><li><a href="/registry/hangzhou-kangji-medical-instrument/">Hangzhou Kangji Medical Instrument Co.,</a> — ME0000001522SFDAA00038 — official status “Active”, expiry date on record 2028-08-16; ME0000001522SFDAA00040 — official status “Active”, expiry date on record 2028-08-16</li><li><a href="/registry/hygeia-medical-kunshan/">Hygeia Medical (Kunshan) Co., Ltd.</a> — ME0000005396SFDAA00010 — official status “Active”, expiry date on record 2028-08-26</li><li><a href="/registry/igenesis-shanghai/">Igenesis (Shanghai) Co., Ltd</a> — ME0000000530SFDAA00084 — official status “Active”, expiry date on record 2028-09-10; ME0000000530SFDAA00039 — official status “Active”, expiry date on record 2028-08-14; ME0000000530SFDAA00086 — official status “Active”, expiry date on record 2028-08-14; ME0000000530SFDAA00087 — official status “Active”, expiry date on record 2028-08-14</li><li><a href="/registry/innolcon-medical-technology-suzhou/">Innolcon Medical Technology (Suzhou) Co., Ltd.</a> — ME0000014453SFDAA00024 — official status “Active”, expiry date on record 2028-08-26; ME0000014453SFDAA00025 — official status “Active”, expiry date on record 2028-08-26</li><li><a href="/registry/jiangsu-brightness-medical-device/">Jiangsu Brightness Medical Device Co.,Lt</a> — ME0000000115SFDAA01896 — official status “Active”, expiry date on record 2028-09-21</li><li><a href="/registry/shanghai-kinmed-import-export/">Shanghai Kinmed Import and Export Co., Ltd</a> — ME0000002566SFDAA00188 — official status “Active”, expiry date on record 2028-08-25; ME0000002566SFDAA00189 — official status “Active”, expiry date on record 2028-08-25; ME0000002566SFDAA00190 — official status “Active”, expiry date on record 2028-08-25</li><li><a href="/registry/zhejiang-longterm-medical-technology/">Zhejiang Longterm Medical Technology Co..</a> — ME0000012240SFDAA00052 — official status “Active”, expiry date on record 2028-08-06</li><li><a href="/registry/zybio/">Zybio INC.</a> — ME0000000486SFDAA00222 — official status “Active”, expiry date on record 2028-07-21; ME0000000486SFDAA00223 — official status “Active”, expiry date on record 2028-07-21; ME0000000486SFDAA00224 — official status “Active”, expiry date on record 2028-07-21</li></ul></div><p class="r-note">Full method, sources and blind spots: <a href="/registry/methodology/">methodology</a>.</p></main>
 <footer class="wrap foot">
 <div class="l"><a href="/registry/">Registry</a> · <a href="/registry/methodology/">Methodology</a></div>
 <div class="l">Names, numbers and dates are copied from the registers; every line links to the official record.</div>

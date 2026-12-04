@@ -16,51 +16,51 @@ main.wrap{padding-bottom:40px}
 p{margin:0 0 12px}
 h1{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.3;margin:26px 0 6px}
 h2{font-family:var(--sans);font-weight:600;font-size:18px;margin:28px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
-.sub{color:var(--ink2);margin:0 0 16px}
+.r-sub{color:var(--ink2);margin:0 0 16px}
 .nw{white-space:nowrap}
-.glance dd .nw{display:inline-block}
-.pill{display:inline-block;padding:2px 9px;border-radius:2px;font-size:12.5px;border:1px solid var(--rule);
+.r-glance dd .nw{display:inline-block}
+.r-pill{display:inline-block;padding:2px 9px;border-radius:2px;font-size:12.5px;border:1px solid var(--rule);
 background:var(--paper-hi);color:var(--ink2);letter-spacing:.02em}
-.pill.ok{color:var(--accent);border-color:#B9CECB;background:#EFF4F2}
-.pill.warn{color:var(--alert);border-color:#E3C4B2;background:#FBF2EC}
-.pill.bad{color:var(--alert);border-color:#E3C4B2;background:#FBF2EC}
-.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:var(--paper-hi)}
+.r-pill.ok{color:var(--accent);border-color:#B9CECB;background:#EFF4F2}
+.r-pill.warn{color:var(--alert);border-color:#E3C4B2;background:#FBF2EC}
+.r-pill.bad{color:var(--alert);border-color:#E3C4B2;background:#FBF2EC}
+.r-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:var(--paper-hi)}
 table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--paper-hi)}
 th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
 th{font-weight:600;color:var(--ink3);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.rec{border:1px solid var(--rule);background:var(--paper-hi);padding:14px 16px;margin:10px 0}
-.rec .meta{color:var(--ink2);font-size:13px}
-.note{color:var(--ink2);font-size:14px}
-.legend{color:var(--ink3);font-size:13.5px;margin:8px 0 0}
-.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.chips li a{display:inline-block;border:1px solid var(--rule);padding:4px 11px;font-size:14px;color:var(--accent);
+.r-rec{border:1px solid var(--rule);background:var(--paper-hi);padding:14px 16px;margin:10px 0}
+.r-rec .r-meta{color:var(--ink2);font-size:13px}
+.r-note{color:var(--ink2);font-size:14px}
+.r-legend{color:var(--ink3);font-size:13.5px;margin:8px 0 0}
+.r-chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.r-chips li a{display:inline-block;border:1px solid var(--rule);padding:4px 11px;font-size:14px;color:var(--accent);
 text-decoration:none;background:var(--paper-hi)}
-.chips li a:hover{border-color:var(--accent)}
+.r-chips li a:hover{border-color:var(--accent)}
 form.alert{border:1px solid var(--rule);background:var(--paper-hi);padding:16px;margin:14px 0}
 input[type=email],input[type=search],select{font:inherit;padding:8px 10px;border:1px solid var(--rule);
 background:var(--paper-hi);color:var(--ink)}
 button{font:inherit;padding:8px 14px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
 button:hover{background:var(--accent);border-color:var(--accent)}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
-.tabs button{background:var(--paper-hi);color:var(--ink);border-color:var(--rule)}
-.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.r-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.r-tabs button{background:var(--paper-hi);color:var(--ink);border-color:var(--rule)}
+.r-tabs button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 [role=tabpanel][hidden]{display:none}
-.glance{border:1px solid var(--rule);background:var(--paper-hi);padding:14px 16px;margin:14px 0}
-.glance dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}
-.glance dt{color:var(--ink3);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
-.glance dd{margin:0;font-size:15px}
+.r-glance{border:1px solid var(--rule);background:var(--paper-hi);padding:14px 16px;margin:14px 0}
+.r-glance dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}
+.r-glance dt{color:var(--ink3);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.r-glance dd{margin:0;font-size:15px}
 main a{color:var(--accent)}
 code{font-size:13px;background:#EDEAE2;padding:1px 5px}
 @media (max-width:700px){
   h1{font-size:24px;margin-top:18px}
   h2{font-size:16.5px;margin-top:22px}
-  .glance dl{grid-template-columns:1fr;gap:2px 0}
-  .glance dt{margin-top:6px}
+  .r-glance dl{grid-template-columns:1fr;gap:2px 0}
+  .r-glance dt{margin-top:6px}
   table{font-size:13.5px} th,td{padding:8px}
-  .tabs button{font-size:13px;padding:7px 10px}
+  .r-tabs button{font-size:13px;padding:7px 10px}
   input[type=search],select{width:100%}
-  .tablewrap{max-width:100%}
-  .tablewrap th:first-child,.tablewrap td:first-child{position:sticky;left:0;background:var(--paper-hi);z-index:1;
+  .r-tablewrap{max-width:100%}
+  .r-tablewrap th:first-child,.r-tablewrap td:first-child{position:sticky;left:0;background:var(--paper-hi);z-index:1;
   box-shadow:1px 0 0 var(--rule)}
 }
 </style>
@@ -79,7 +79,7 @@ code{font-size:13px;background:#EDEAE2;padding:1px 5px}
 <main class="wrap">
 <h1>Supplier 400824: China manufacturers on NUPCO award rows</h1>
 <p id="answer">As of 2026-12-05, the NUPCO award tables list 1 confirmed China-based manufacturer under supplier 400824.</p>
-<p class="note">An award row under a supplier number does not show who holds the SFDA authorized representative licence, or any agency or distribution agreement.</p><h2>Manufacturers on this page</h2><div id="list"><ul><li><a href="/registry/hangzhou-kangji-medical-instrument/">Hangzhou Kangji Medical Instrument Co.,</a> — 2 award rows under this supplier on the NUPCO award tables</li></ul></div><p class="note">Full method, sources and blind spots: <a href="/registry/methodology/">methodology</a>.</p></main>
+<p class="r-note">An award row under a supplier number does not show who holds the SFDA authorized representative licence, or any agency or distribution agreement.</p><h2>Manufacturers on this page</h2><div id="list"><ul><li><a href="/registry/hangzhou-kangji-medical-instrument/">Hangzhou Kangji Medical Instrument Co.,</a> — 2 award rows under this supplier on the NUPCO award tables</li></ul></div><p class="r-note">Full method, sources and blind spots: <a href="/registry/methodology/">methodology</a>.</p></main>
 <footer class="wrap foot">
 <div class="l"><a href="/registry/">Registry</a> · <a href="/registry/methodology/">Methodology</a></div>
 <div class="l">Names, numbers and dates are copied from the registers; every line links to the official record.</div>
