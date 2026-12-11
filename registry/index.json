@@ -300,17 +300,6 @@
    "latest_sfda_expiry": "2028-06-13"
   },
   {
-   "slug": "changzhou-care-de-sanitary",
-   "name": "Changzhou Care- De Sanitary",
-   "entity": "pending",
-   "whx2027": false,
-   "categories": [],
-   "suppliers": [
-    "400846"
-   ],
-   "latest_sfda_expiry": ""
-  },
-  {
    "slug": "changzhou-care-de-sanitary-material",
    "name": "Changzhou Care-de Sanitary Material Co., Ltd",
    "entity": "pending",
