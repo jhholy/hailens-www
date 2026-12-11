@@ -47,7 +47,7 @@
    "suppliers": [
     "401126"
    ],
-   "latest_sfda_expiry": "2028-03-14"
+   "latest_sfda_expiry": "2026-12-26"
   },
   {
    "slug": "anhui-medpurest-medical-technology-co-ltd",
@@ -77,7 +77,7 @@
    "suppliers": [
     "400471"
    ],
-   "latest_sfda_expiry": "2027-02-12"
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "anqing-weiruima-new-material-technology",
@@ -121,7 +121,7 @@
    "suppliers": [
     "400293"
    ],
-   "latest_sfda_expiry": "2029-10-28"
+   "latest_sfda_expiry": "2028-09-10"
   },
   {
    "slug": "assure-tech-hangzhou",
@@ -132,7 +132,7 @@
    "suppliers": [
     "400154"
    ],
-   "latest_sfda_expiry": "2029-11-29"
+   "latest_sfda_expiry": "2027-12-16"
   },
   {
    "slug": "auckland-medical-polymer-tianjin",
@@ -168,7 +168,7 @@
    "suppliers": [
     "400287"
    ],
-   "latest_sfda_expiry": "2028-09-14"
+   "latest_sfda_expiry": "2028-02-20"
   },
   {
    "slug": "baron-china",
@@ -224,7 +224,7 @@
    "slug": "beijing-target-medical-technologies",
    "name": "Beijing Target Medical Technologies, Inc",
    "entity": "confirmed",
-   "whx2027": false,
+   "whx2027": true,
    "categories": [
     "监护/生命支持",
     "注射/穿刺/导管"
@@ -271,7 +271,7 @@
    "suppliers": [
     "401087"
    ],
-   "latest_sfda_expiry": "2029-08-18"
+   "latest_sfda_expiry": "2027-04-13"
   },
   {
    "slug": "changsha-changjiu-medical-technology",
@@ -495,7 +495,7 @@
     "400497",
     "400619"
    ],
-   "latest_sfda_expiry": "2029-11-01"
+   "latest_sfda_expiry": "2029-04-28"
   },
   {
    "slug": "dongguan-tondaus-meditech",
@@ -506,7 +506,7 @@
    "suppliers": [
     "400482"
    ],
-   "latest_sfda_expiry": "2027-08-07"
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "dongguan-tt-medical",
@@ -638,7 +638,7 @@
    "slug": "guangzhou-becon-bio-technology",
    "name": "Guangzhou Becon Bio Technology Co., Ltd",
    "entity": "pending",
-   "whx2027": true,
+   "whx2027": false,
    "categories": [
     "病理/免疫组化"
    ],
@@ -746,7 +746,7 @@
    "suppliers": [
     "400544"
    ],
-   "latest_sfda_expiry": "2029-09-15"
+   "latest_sfda_expiry": "2029-09-02"
   },
   {
    "slug": "hainan-poly-pharm",
@@ -772,7 +772,7 @@
     "400229",
     "400239"
    ],
-   "latest_sfda_expiry": "2027-01-18"
+   "latest_sfda_expiry": "2026-11-13"
   },
   {
    "slug": "hangzhou-boer-medical-instrument",
@@ -979,7 +979,7 @@
     "400726",
     "401974"
    ],
-   "latest_sfda_expiry": "2028-08-26"
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "intco",
@@ -1234,7 +1234,7 @@
    "slug": "microport",
    "name": "MICROPORT",
    "entity": "pending",
-   "whx2027": true,
+   "whx2027": false,
    "categories": [
     "骨科/植入物",
     "注射/穿刺/导管"
@@ -1276,7 +1276,7 @@
    "suppliers": [
     "400890"
    ],
-   "latest_sfda_expiry": "2027-06-26"
+   "latest_sfda_expiry": "2026-05-18"
   },
   {
    "slug": "mpack",
@@ -1655,7 +1655,7 @@
    "suppliers": [
     "400482"
    ],
-   "latest_sfda_expiry": "2027-10-11"
+   "latest_sfda_expiry": "2027-01-07"
   },
   {
    "slug": "shandong-lianfa-medical-plastic-products",
@@ -1705,7 +1705,7 @@
    "suppliers": [
     "400482"
    ],
-   "latest_sfda_expiry": "2024-05-26"
+   "latest_sfda_expiry": "2028-04-12"
   },
   {
    "slug": "shanghai-henlius-biopharmaceutical",
