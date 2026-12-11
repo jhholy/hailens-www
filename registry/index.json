@@ -18,7 +18,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "See the evidence ledger for the query and its result."
+    "牙科"
    ],
    "suppliers": [
     "400920"
@@ -42,7 +42,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "401126"
@@ -55,9 +55,9 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/",
-    "/ /"
+    "检验通用试剂/耗材",
+    "骨科/植入物",
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400544",
@@ -72,7 +72,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "缝合/吻合器"
    ],
    "suppliers": [
     "400471"
@@ -96,9 +96,9 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/",
-    "/",
-    "/"
+    "消毒供应/包装",
+    "微生物/培养",
+    "监护/生命支持"
    ],
    "suppliers": [
     "400293",
@@ -114,9 +114,9 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/ /",
-    "/"
+    "检验通用试剂/耗材",
+    "注射/穿刺/导管",
+    "介入/心血管"
    ],
    "suppliers": [
     "400293"
@@ -151,8 +151,8 @@
    "entity": "pending",
    "whx2027": true,
    "categories": [
-    "/",
-    "/"
+    "检验通用试剂/耗材",
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400001"
@@ -176,7 +176,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "400611"
@@ -189,7 +189,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "401575"
@@ -213,7 +213,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "401490"
@@ -226,8 +226,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/ /"
+    "监护/生命支持",
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "401330"
@@ -253,7 +253,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "See the evidence ledger for the query and its result."
+    "牙科"
    ],
    "suppliers": [
     "400323"
@@ -266,7 +266,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "401087"
@@ -279,7 +279,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "See the evidence ledger for the query and its result."
+    "眼科"
    ],
    "suppliers": [
     "400243"
@@ -292,7 +292,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "骨科/植入物"
    ],
    "suppliers": [
     "400195"
@@ -305,7 +305,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "400529",
@@ -320,7 +320,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "消毒供应/包装"
    ],
    "suppliers": [
     "400293"
@@ -333,7 +333,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "腔镜/内镜"
    ],
    "suppliers": [
     "401105"
@@ -357,8 +357,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "腔镜/内镜",
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "400464"
@@ -371,8 +371,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/CRRT",
-    "/"
+    "透析/CRRT",
+    "消毒供应/包装"
    ],
    "suppliers": [
     "401169"
@@ -385,7 +385,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400568"
@@ -398,8 +398,8 @@
    "entity": "pending",
    "whx2027": null,
    "categories": [
-    "/",
-    "/"
+    "检验通用试剂/耗材",
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400568"
@@ -412,8 +412,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "腔镜/内镜",
+    "监护/生命支持"
    ],
    "suppliers": [
     "400579"
@@ -426,7 +426,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "微生物/培养"
    ],
    "suppliers": [
     "400154",
@@ -441,10 +441,10 @@
    "entity": "pending",
    "whx2027": true,
    "categories": [
-    "/",
-    "/",
-    "See the evidence ledger for the query and its result.",
-    "/"
+    "病理/免疫组化",
+    "病床/家具",
+    "医用气体",
+    "分子/核酸"
    ],
    "suppliers": [
     "400154",
@@ -462,7 +462,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "骨科/植入物"
    ],
    "suppliers": [
     "400537"
@@ -487,9 +487,9 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/",
-    "/"
+    "骨科/植入物",
+    "过敏原/免疫检测",
+    "康复/压力衣"
    ],
    "suppliers": [
     "400497",
@@ -514,7 +514,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400209",
@@ -539,7 +539,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/POCT"
+    "血气/POCT"
    ],
    "suppliers": [
     "400287"
@@ -552,9 +552,9 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/ /",
-    "/",
-    "/"
+    "注射/穿刺/导管",
+    "耳鼻喉/气道",
+    "敷料/防护"
    ],
    "suppliers": [
     "400013",
@@ -568,7 +568,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "腔镜/内镜"
    ],
    "suppliers": [
     "400115",
@@ -582,8 +582,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "康复/压力衣",
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "400720"
@@ -596,7 +596,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "骨科/植入物"
    ],
    "suppliers": [
     "400619"
@@ -609,10 +609,10 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/ /",
-    "/CRRT",
-    "/",
-    "/"
+    "注射/穿刺/导管",
+    "透析/CRRT",
+    "消毒供应/包装",
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "400529",
@@ -626,8 +626,8 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/ /",
-    "/"
+    "注射/穿刺/导管",
+    "敷料/防护"
    ],
    "suppliers": [
     "400680"
@@ -640,7 +640,7 @@
    "entity": "pending",
    "whx2027": true,
    "categories": [
-    "/"
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400249"
@@ -653,7 +653,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "401371"
@@ -666,7 +666,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400431"
@@ -679,7 +679,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "骨科/植入物"
    ],
    "suppliers": [
     "400611"
@@ -703,8 +703,8 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "腔镜/内镜",
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "401471"
@@ -717,7 +717,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "骨科/植入物"
    ],
    "suppliers": [
     "400662"
@@ -741,7 +741,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "400544"
@@ -763,10 +763,10 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "See the evidence ledger for the query and its result.",
-    "/",
-    "/ /"
+    "病理/免疫组化",
+    "手术器械",
+    "检验通用试剂/耗材",
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400229",
@@ -780,11 +780,11 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/",
-    "/",
-    "/",
-    "/"
+    "腔镜/内镜",
+    "检验通用试剂/耗材",
+    "监护/生命支持",
+    "消毒供应/包装",
+    "缝合/吻合器"
    ],
    "suppliers": [
     "400214"
@@ -797,9 +797,9 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/",
-    "/",
-    "/ /"
+    "监护/生命支持",
+    "耳鼻喉/气道",
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400482",
@@ -813,9 +813,9 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/",
-    "/"
+    "腔镜/内镜",
+    "检验通用试剂/耗材",
+    "敷料/防护"
    ],
    "suppliers": [
     "400083",
@@ -830,7 +830,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/"
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400431",
@@ -844,7 +844,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "耳鼻喉/气道"
    ],
    "suppliers": [
     "400844"
@@ -857,7 +857,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "腔镜/内镜"
    ],
    "suppliers": [
     "400726"
@@ -870,7 +870,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "400482"
@@ -883,9 +883,9 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/",
-    "/"
+    "病床/家具",
+    "消毒供应/包装",
+    "敷料/防护"
    ],
    "suppliers": [
     "400413"
@@ -898,7 +898,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "400471"
@@ -911,7 +911,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "400497"
@@ -924,7 +924,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "See the evidence ledger for the query and its result."
+    "牙科"
    ],
    "suppliers": [
     "400580"
@@ -937,8 +937,8 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "介入/心血管",
+    "腔镜/内镜"
    ],
    "suppliers": [
     "401974"
@@ -973,7 +973,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "腔镜/内镜"
    ],
    "suppliers": [
     "400726",
@@ -987,7 +987,7 @@
    "entity": "pending",
    "whx2027": null,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "401013"
@@ -1040,8 +1040,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/ /"
+    "消毒供应/包装",
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400544"
@@ -1065,7 +1065,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400544"
@@ -1078,7 +1078,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "400249"
@@ -1091,8 +1091,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "耳鼻喉/气道",
+    "敷料/防护"
    ],
    "suppliers": [
     "400482"
@@ -1116,13 +1116,13 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/",
-    "/ /",
-    "See the evidence ledger for the query and its result.",
-    "/",
-    "/",
-    "/",
-    "/"
+    "病理/免疫组化",
+    "注射/穿刺/导管",
+    "手术器械",
+    "腔镜/内镜",
+    "介入/心血管",
+    "监护/生命支持",
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "400008"
@@ -1135,8 +1135,8 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "耳鼻喉/气道",
+    "敷料/防护"
    ],
    "suppliers": [
     "400252"
@@ -1160,7 +1160,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "See the evidence ledger for the query and its result."
+    "眼科"
    ],
    "suppliers": [
     "400695"
@@ -1173,11 +1173,11 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/ /",
-    "/",
-    "/",
-    "/"
+    "介入/心血管",
+    "注射/穿刺/导管",
+    "康复/压力衣",
+    "影像/放射",
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "400483"
@@ -1190,7 +1190,7 @@
    "entity": "pending",
    "whx2027": true,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400008"
@@ -1203,9 +1203,9 @@
    "entity": "confirmed",
    "whx2027": null,
    "categories": [
-    "/",
-    "See the evidence ledger for the query and its result.",
-    "/"
+    "敷料/防护",
+    "手术器械",
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "400249"
@@ -1218,12 +1218,12 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/",
-    "/",
-    "/ /",
-    "See the evidence ledger for the query and its result.",
-    "/"
+    "介入/心血管",
+    "检验通用试剂/耗材",
+    "病理/免疫组化",
+    "注射/穿刺/导管",
+    "手术器械",
+    "监护/生命支持"
    ],
    "suppliers": [
     "400579"
@@ -1236,8 +1236,8 @@
    "entity": "pending",
    "whx2027": true,
    "categories": [
-    "/",
-    "/ /"
+    "骨科/植入物",
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400034",
@@ -1253,13 +1253,13 @@
    "entity": "pending",
    "whx2027": null,
    "categories": [
-    "See the evidence ledger for the query and its result.",
-    "/",
-    "/",
-    "/",
-    "See the evidence ledger for the query and its result.",
-    "See the evidence ledger for the query and its result.",
-    "/"
+    "生化",
+    "腔镜/内镜",
+    "检验通用试剂/耗材",
+    "监护/生命支持",
+    "手术器械",
+    "血球",
+    "介入/心血管"
    ],
    "suppliers": [
     "400008",
@@ -1284,9 +1284,9 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/",
-    "/",
-    "/"
+    "消毒供应/包装",
+    "检验通用试剂/耗材",
+    "监护/生命支持"
    ],
    "suppliers": [
     "400214"
@@ -1299,7 +1299,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "康复/压力衣"
    ],
    "suppliers": [
     "400611"
@@ -1312,7 +1312,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400209"
@@ -1334,8 +1334,8 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/",
-    "/ /"
+    "消毒供应/包装",
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400611"
@@ -1381,8 +1381,8 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/",
-    "See the evidence ledger for the query and its result."
+    "消毒供应/包装",
+    "手术器械"
    ],
    "suppliers": [
     "400611"
@@ -1415,7 +1415,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "401087"
@@ -1428,11 +1428,11 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/",
-    "/",
-    "/",
-    "/",
-    "/"
+    "消毒供应/包装",
+    "耳鼻喉/气道",
+    "监护/生命支持",
+    "检验通用试剂/耗材",
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400217",
@@ -1449,7 +1449,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "See the evidence ledger for the query and its result."
+    "手术器械"
    ],
    "suppliers": [
     "401368"
@@ -1462,8 +1462,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "耳鼻喉/气道",
+    "监护/生命支持"
    ],
    "suppliers": [
     "400877",
@@ -1489,8 +1489,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "检验通用试剂/耗材",
+    "监护/生命支持"
    ],
    "suppliers": [
     "400228",
@@ -1504,7 +1504,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "监护/生命支持"
    ],
    "suppliers": [
     "400381",
@@ -1518,12 +1518,12 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/",
-    "/",
-    "/ /",
-    "/",
-    "/",
-    "/"
+    "检验通用试剂/耗材",
+    "病理/免疫组化",
+    "注射/穿刺/导管",
+    "消毒供应/包装",
+    "分子/核酸",
+    "骨科/植入物"
    ],
    "suppliers": [
     "401318"
@@ -1558,8 +1558,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "腔镜/内镜",
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "400726"
@@ -1572,9 +1572,9 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/",
-    "/",
-    "/"
+    "缝合/吻合器",
+    "检验通用试剂/耗材",
+    "腔镜/内镜"
    ],
    "suppliers": [
     "400562"
@@ -1587,8 +1587,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "缝合/吻合器",
+    "监护/生命支持"
    ],
    "suppliers": [
     "400582"
@@ -1623,7 +1623,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "监护/生命支持"
    ],
    "suppliers": [
     "400529"
@@ -1636,8 +1636,8 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/ /",
-    "/"
+    "注射/穿刺/导管",
+    "消毒供应/包装"
    ],
    "suppliers": [
     "400544"
@@ -1650,7 +1650,7 @@
    "entity": "confirmed",
    "whx2027": null,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "400482"
@@ -1685,8 +1685,8 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/CRRT",
-    "/"
+    "透析/CRRT",
+    "消毒供应/包装"
    ],
    "suppliers": [
     "401049"
@@ -1699,8 +1699,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/ /",
-    "/"
+    "注射/穿刺/导管",
+    "消毒供应/包装"
    ],
    "suppliers": [
     "400482"
@@ -1733,7 +1733,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400509"
@@ -1746,9 +1746,9 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/ /",
-    "/",
-    "/"
+    "注射/穿刺/导管",
+    "敷料/防护",
+    "骨科/植入物"
    ],
    "suppliers": [
     "400293",
@@ -1765,9 +1765,9 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/ /",
-    "/"
+    "监护/生命支持",
+    "注射/穿刺/导管",
+    "耳鼻喉/气道"
    ],
    "suppliers": [
     "400312",
@@ -1781,7 +1781,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400418"
@@ -1794,7 +1794,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/"
+    "耳鼻喉/气道"
    ],
    "suppliers": [
     "400413"
@@ -1807,11 +1807,11 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/",
-    "/",
-    "/",
-    "/",
-    "/ /"
+    "腔镜/内镜",
+    "检验通用试剂/耗材",
+    "监护/生命支持",
+    "消毒供应/包装",
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400544",
@@ -1837,7 +1837,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "腔镜/内镜"
    ],
    "suppliers": [
     "401373"
@@ -1850,7 +1850,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "康复/压力衣"
    ],
    "suppliers": [
     "400211",
@@ -1864,7 +1864,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [],
    "latest_sfda_expiry": ""
@@ -1875,7 +1875,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "消毒供应/包装"
    ],
    "suppliers": [
     "400293"
@@ -1899,8 +1899,8 @@
    "entity": "pending",
    "whx2027": true,
    "categories": [
-    "See the evidence ledger for the query and its result.",
-    "/"
+    "生化",
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400609"
@@ -1913,8 +1913,8 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/",
-    "/"
+    "消毒供应/包装",
+    "监护/生命支持"
    ],
    "suppliers": [
     "400149",
@@ -1941,7 +1941,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400492"
@@ -1954,8 +1954,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "骨科/植入物",
+    "腔镜/内镜"
    ],
    "suppliers": [
     "400562"
@@ -1968,12 +1968,12 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/",
-    "/",
-    "/",
-    "See the evidence ledger for the query and its result.",
-    "/ /"
+    "消毒供应/包装",
+    "监护/生命支持",
+    "敷料/防护",
+    "介入/心血管",
+    "手术器械",
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400413"
@@ -1986,7 +1986,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "See the evidence ledger for the query and its result."
+    "手术器械"
    ],
    "suppliers": [
     "401802"
@@ -2019,7 +2019,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "腔镜/内镜"
    ],
    "suppliers": [
     "400190",
@@ -2044,7 +2044,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400129"
@@ -2057,8 +2057,8 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/ /",
-    "/"
+    "注射/穿刺/导管",
+    "监护/生命支持"
    ],
    "suppliers": [
     "400211"
@@ -2071,11 +2071,11 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/",
-    "/",
-    "See the evidence ledger for the query and its result.",
-    "/ /",
-    "/"
+    "腔镜/内镜",
+    "检验通用试剂/耗材",
+    "手术器械",
+    "注射/穿刺/导管",
+    "介入/心血管"
    ],
    "suppliers": [
     "400190",
@@ -2089,8 +2089,8 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/",
-    "/"
+    "检验通用试剂/耗材",
+    "腔镜/内镜"
    ],
    "suppliers": [
     "400726"
@@ -2114,7 +2114,7 @@
    "entity": "pending",
    "whx2027": true,
    "categories": [
-    "/"
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "401168",
@@ -2128,7 +2128,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "病理/免疫组化"
    ],
    "suppliers": [
     "400611"
@@ -2141,7 +2141,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "400798"
@@ -2154,8 +2154,8 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "检验通用试剂/耗材",
+    "分子/核酸"
    ],
    "suppliers": [
     "400909"
@@ -2168,7 +2168,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "See the evidence ledger for the query and its result."
+    "眼科"
    ],
    "suppliers": [
     "401250"
@@ -2203,8 +2203,8 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/",
-    "/"
+    "检验通用试剂/耗材",
+    "消毒供应/包装"
    ],
    "suppliers": [
     "400574"
@@ -2226,7 +2226,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "骨科/植入物"
    ],
    "suppliers": [
     "400154"
@@ -2239,7 +2239,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "402023"
@@ -2252,7 +2252,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/"
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "400529"
@@ -2265,7 +2265,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "监护/生命支持"
    ],
    "suppliers": [
     "400732"
@@ -2278,7 +2278,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "骨科/植入物"
    ],
    "suppliers": [
     "400216"
@@ -2291,7 +2291,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/"
+    "敷料/防护"
    ],
    "suppliers": [
     "400482"
@@ -2348,7 +2348,7 @@
    "entity": "pending",
    "whx2027": false,
    "categories": [
-    "/"
+    "检验通用试剂/耗材"
    ],
    "suppliers": [
     "400249"
@@ -2372,7 +2372,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/ /"
+    "注射/穿刺/导管"
    ],
    "suppliers": [
     "401610"
@@ -2385,7 +2385,7 @@
    "entity": "confirmed",
    "whx2027": false,
    "categories": [
-    "/"
+    "耳鼻喉/气道"
    ],
    "suppliers": [
     "400670",
@@ -2399,7 +2399,7 @@
    "entity": "confirmed",
    "whx2027": true,
    "categories": [
-    "/"
+    "分子/核酸"
    ],
    "suppliers": [
     "400180"
