@@ -2,6 +2,24 @@
  "as_of": "2026-12-11",
  "entries": [
   {
+   "slug": "accubiotech",
+   "name": "Accubiotech Co., Ltd",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "acon-biotech-hangzhou",
+   "name": "Acon Biotech (hangzhou) Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "aerove-product-jiangsu",
    "name": "Aerove Product Jiangsu Co., Ltd",
    "entity": "pending",
@@ -37,6 +55,24 @@
    "latest_sfda_expiry": "2027-09-17"
   },
   {
+   "slug": "anhui-deepblue-medical-technology",
+   "name": "Anhui Deepblue Medical Technology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "anhui-formaster-biosci",
+   "name": "Anhui Formaster Biosci Co., Ltd.",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "anhui-intco-medical-products",
    "name": "Anhui Intco Medical Products",
    "entity": "confirmed",
@@ -47,7 +83,7 @@
    "suppliers": [
     "401126"
    ],
-   "latest_sfda_expiry": "2026-12-26"
+   "latest_sfda_expiry": "2027-06-14"
   },
   {
    "slug": "anhui-medpurest-medical-technology-co-ltd",
@@ -77,7 +113,7 @@
    "suppliers": [
     "400471"
    ],
-   "latest_sfda_expiry": ""
+   "latest_sfda_expiry": "2027-02-12"
   },
   {
    "slug": "anqing-weiruima-new-material-technology",
@@ -121,7 +157,7 @@
    "suppliers": [
     "400293"
    ],
-   "latest_sfda_expiry": "2028-09-10"
+   "latest_sfda_expiry": "2029-10-28"
   },
   {
    "slug": "assure-tech-hangzhou",
@@ -132,7 +168,7 @@
    "suppliers": [
     "400154"
    ],
-   "latest_sfda_expiry": "2027-12-16"
+   "latest_sfda_expiry": "2027-09-19"
   },
   {
    "slug": "auckland-medical-polymer-tianjin",
@@ -168,7 +204,16 @@
    "suppliers": [
     "400287"
    ],
-   "latest_sfda_expiry": "2028-02-20"
+   "latest_sfda_expiry": "2028-09-14"
+  },
+  {
+   "slug": "b-e-bio-technology",
+   "name": "B & E Bio-Technology Co., Ltd",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "baron-china",
@@ -181,6 +226,15 @@
    "suppliers": [
     "400611"
    ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "beiant",
+   "name": "Beiant",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
    "latest_sfda_expiry": ""
   },
   {
@@ -197,6 +251,15 @@
    "latest_sfda_expiry": "2028-07-22"
   },
   {
+   "slug": "beijing-diagreat-biotechnologies",
+   "name": "Beijing Diagreat Biotechnologies Co., Ltd",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "beijing-mintmedico-technology",
    "name": "Beijing Mintmedico Technology",
    "entity": "pending",
@@ -206,6 +269,33 @@
     "400156"
    ],
    "latest_sfda_expiry": "2028-01-20"
+  },
+  {
+   "slug": "beijing-ruicheng-medical-supplies",
+   "name": "Beijing Ruicheng Medical Supplies Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "beijing-strong-biotechnologies",
+   "name": "Beijing Strong Biotechnologies, INC.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "beijing-succeeder-technology",
+   "name": "Beijing Succeeder Technology Inc.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "beijing-taijieweiye-technology",
@@ -235,6 +325,15 @@
    "latest_sfda_expiry": "2027-08-16"
   },
   {
+   "slug": "beijing-wantai-biological-pharmacy-enterprise",
+   "name": "Beijing Wantai Biological Pharmacy Enterprise Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "beijing-zksk-technology",
    "name": "Beijing ZKSK Technology",
    "entity": "confirmed",
@@ -246,6 +345,51 @@
     "400638"
    ],
    "latest_sfda_expiry": "2029-10-15"
+  },
+  {
+   "slug": "beijing-zonci-technology-development",
+   "name": "Beijing Zonci Technology Development Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "being-technology",
+   "name": "Being Technology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "biogiox-liimited",
+   "name": "Biogiox Liimited",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "biosino-bio-technology-and-science",
+   "name": "BioSino Bio-Technology And Science Inc.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "bioway-biological-technology",
+   "name": "Bioway Biological Technology Co., Ltd",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "bloomden",
@@ -271,7 +415,16 @@
    "suppliers": [
     "401087"
    ],
-   "latest_sfda_expiry": "2027-04-13"
+   "latest_sfda_expiry": "2029-08-18"
+  },
+  {
+   "slug": "caretium-medical-instruments",
+   "name": "Caretium Medical Instruments Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "changsha-changjiu-medical-technology",
@@ -407,6 +560,15 @@
    "latest_sfda_expiry": ""
   },
   {
+   "slug": "chongqing-isia-bio-technology",
+   "name": "Chongqing Isia Bio-Technology Co., Ltd",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "chongqing-jinshan-science-technology",
    "name": "Chongqing Jinshan Science & Technology",
    "entity": "confirmed",
@@ -457,6 +619,42 @@
    "latest_sfda_expiry": ""
   },
   {
+   "slug": "core-technology",
+   "name": "Core Technology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "coyote-bioscience",
+   "name": "Coyote Bioscience Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "dewei-medical-equipment",
+   "name": "Dewei Medical Equipment Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "dirui-industrial",
+   "name": "Dirui Industrial Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "dongguan-kaiser-technology",
    "name": "Dongguan Kaiser Technology",
    "entity": "confirmed",
@@ -501,12 +699,12 @@
    "slug": "dongguan-tondaus-meditech",
    "name": "Dongguan Tondaus Meditech",
    "entity": "confirmed",
-   "whx2027": false,
+   "whx2027": true,
    "categories": [],
    "suppliers": [
     "400482"
    ],
-   "latest_sfda_expiry": ""
+   "latest_sfda_expiry": "2027-08-07"
   },
   {
    "slug": "dongguan-tt-medical",
@@ -545,6 +743,33 @@
     "400287"
    ],
    "latest_sfda_expiry": "2027-11-23"
+  },
+  {
+   "slug": "e-lab-biological-science-technology",
+   "name": "E-lab Biological Science & Technology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "eaglenos-sciences",
+   "name": "Eaglenos Sciences, Inc.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "edan-instruments",
+   "name": "Edan Instruments,Inc.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "elite-medical-nanjing",
@@ -594,13 +819,40 @@
    "slug": "foshan-dongfang-medical-equipment-manufa",
    "name": "Foshan Dongfang Medical Equipment Manufa",
    "entity": "pending",
-   "whx2027": false,
+   "whx2027": true,
    "categories": [
     "骨科/植入物"
    ],
    "suppliers": [
     "400619"
    ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "genrui-biotech",
+   "name": "Genrui Biotech INC",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "getein-biotech",
+   "name": "Getein Biotech",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "goldsite-diagnostics",
+   "name": "Goldsite Diagnostics Inc.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
    "latest_sfda_expiry": ""
   },
   {
@@ -619,6 +871,15 @@
     "400619"
    ],
    "latest_sfda_expiry": "2027-05-27"
+  },
+  {
+   "slug": "guangdong-fapon-biotech",
+   "name": "Guangdong Fapon Biotech Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "guangzhou-aoqun-brush-industry-technolog",
@@ -648,6 +909,24 @@
    "latest_sfda_expiry": ""
   },
   {
+   "slug": "guangzhou-excbio-technology",
+   "name": "Guangzhou Excbio Technology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangzhou-improve-medical-instruments",
+   "name": "Guangzhou Improve Medical Instruments Co., Ltd",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "guangzhou-kaizmed",
    "name": "Guangzhou KAIZMED",
    "entity": "pending",
@@ -658,6 +937,15 @@
    "suppliers": [
     "401371"
    ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "guangzhou-lbp-medicine-science-and-technology",
+   "name": "Guangzhou LBP Medicine Science and Technology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
    "latest_sfda_expiry": ""
   },
   {
@@ -725,6 +1013,15 @@
    "latest_sfda_expiry": ""
   },
   {
+   "slug": "guangzhou-wondfo-biotech",
+   "name": "Guangzhou Wondfo Biotech Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "guangzhou-xinzhu-adhesive-material-co-ltd",
    "name": "Guangzhou Xinzhu Adhesive Material Co., Ltd",
    "entity": "pending",
@@ -746,7 +1043,7 @@
    "suppliers": [
     "400544"
    ],
-   "latest_sfda_expiry": "2029-09-02"
+   "latest_sfda_expiry": "2029-09-15"
   },
   {
    "slug": "hainan-poly-pharm",
@@ -772,7 +1069,25 @@
     "400229",
     "400239"
    ],
-   "latest_sfda_expiry": "2026-11-13"
+   "latest_sfda_expiry": "2027-01-18"
+  },
+  {
+   "slug": "hangzhou-alltest-biotech",
+   "name": "Hangzhou AllTest Biotech Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "hangzhou-biotest-biotech",
+   "name": "Hangzhou Biotest Biotech Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "hangzhou-boer-medical-instrument",
@@ -790,6 +1105,15 @@
     "400214"
    ],
    "latest_sfda_expiry": "2029-10-19"
+  },
+  {
+   "slug": "hangzhou-clongene-biotech",
+   "name": "Hangzhou Clongene Biotech Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "hangzhou-formed-medical-devices",
@@ -822,7 +1146,16 @@
     "400471",
     "400824"
    ],
-   "latest_sfda_expiry": "2029-11-22"
+   "latest_sfda_expiry": "2029-08-25"
+  },
+  {
+   "slug": "hangzhou-lysun-biotechnology",
+   "name": "Hangzhou Lysun Biotechnology Co., Ltd.",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "hangzhou-rollmed",
@@ -863,6 +1196,15 @@
     "400726"
    ],
    "latest_sfda_expiry": "2021-12-21"
+  },
+  {
+   "slug": "hangzhou-yiguoren-biotechnology",
+   "name": "Hangzhou Yiguoren Biotechnology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "hangzhou-yoniner-phannaceutical",
@@ -979,6 +1321,15 @@
     "400726",
     "401974"
    ],
+   "latest_sfda_expiry": "2028-08-26"
+  },
+  {
+   "slug": "innovita-tangshan-biological-technology",
+   "name": "Innovita (TangShan) Biological Technology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
    "latest_sfda_expiry": ""
   },
   {
@@ -992,7 +1343,7 @@
    "suppliers": [
     "401013"
    ],
-   "latest_sfda_expiry": "2028-04-01"
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "intec-products",
@@ -1004,6 +1355,15 @@
     "401201"
    ],
    "latest_sfda_expiry": "2026-04-05"
+  },
+  {
+   "slug": "jiangsu-bioperfectus-technologies",
+   "name": "Jiangsu Bioperfectus Technologies Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "jiangsu-brightness-medical-device",
@@ -1083,7 +1443,7 @@
    "suppliers": [
     "400249"
    ],
-   "latest_sfda_expiry": "2025-10-02"
+   "latest_sfda_expiry": "2028-12-28"
   },
   {
    "slug": "jiangsu-newvalue",
@@ -1185,6 +1545,15 @@
    "latest_sfda_expiry": "2029-03-04"
   },
   {
+   "slug": "maccura-biotechnology",
+   "name": "Maccura Biotechnology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "medcaptain-medical-technology",
    "name": "Medcaptain Medical Technology Co., Ltd",
    "entity": "pending",
@@ -1196,6 +1565,15 @@
     "400008"
    ],
    "latest_sfda_expiry": "2029-11-15"
+  },
+  {
+   "slug": "medicalsystem-biotechnology",
+   "name": "MedicalSystem Biotechnology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "medplus",
@@ -1211,6 +1589,15 @@
     "400249"
    ],
    "latest_sfda_expiry": "2022-12-23"
+  },
+  {
+   "slug": "mei-zhou-cornley-hi-tech",
+   "name": "Mei Zhou Cornley Hi-Tech Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "micro-tech-nanjing",
@@ -1251,7 +1638,7 @@
    "slug": "mindray",
    "name": "MINDRAY",
    "entity": "pending",
-   "whx2027": null,
+   "whx2027": true,
    "categories": [
     "生化",
     "腔镜/内镜",
@@ -1265,7 +1652,7 @@
     "400008",
     "400075"
    ],
-   "latest_sfda_expiry": "2028-03-20"
+   "latest_sfda_expiry": "2027-04-04"
   },
   {
    "slug": "mole-jiangsu-mole-bioscience",
@@ -1276,7 +1663,7 @@
    "suppliers": [
     "400890"
    ],
-   "latest_sfda_expiry": "2026-05-18"
+   "latest_sfda_expiry": "2027-06-26"
   },
   {
    "slug": "mpack",
@@ -1354,6 +1741,15 @@
    "latest_sfda_expiry": "2029-08-18"
   },
   {
+   "slug": "nanodigmbio-nanjing-biotechnology",
+   "name": "Nanodigmbio (Nanjing) Biotechnology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "nantong-filterbio-membrane",
    "name": "Nantong FilterBio Membrane Co., Ltd",
    "entity": "pending",
@@ -1401,6 +1797,15 @@
    "latest_sfda_expiry": ""
   },
   {
+   "slug": "ningbo-chiwell-biotechnology",
+   "name": "Ningbo Chiwell Biotechnology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "ningbo-david",
    "name": "Ningbo David",
    "entity": "confirmed",
@@ -1441,7 +1846,16 @@
     "400675",
     "400720"
    ],
-   "latest_sfda_expiry": "2029-03-30"
+   "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "ningbo-health-gene-technologies",
+   "name": "Ningbo HEALTH Gene Technologies Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "ningbo-ing-tiger-crafts",
@@ -1553,6 +1967,15 @@
    "latest_sfda_expiry": "2029-06-18"
   },
   {
+   "slug": "ningbo-trustlab-instruments",
+   "name": "Ningbo Trustlab Instruments Co., Ltd",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "ningbo-verykind-medical-device",
    "name": "Ningbo Verykind Medical Device Co., Ltd.",
    "entity": "confirmed",
@@ -1596,6 +2019,24 @@
    "latest_sfda_expiry": "2027-05-26"
   },
   {
+   "slug": "qingdao-haier-biomedical",
+   "name": "Qingdao Haier Biomedical Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "qingdao-hightop-biotech",
+   "name": "Qingdao HIGHTOP Biotech Co., Ltd.",
+   "entity": "pending",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "qingdao-maxwell-industry",
    "name": "Qingdao Maxwell Industry Co.",
    "entity": "pending",
@@ -1615,6 +2056,42 @@
    "suppliers": [
     "401168"
    ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "quaero-life-science",
+   "name": "Quaero Life Science Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "rayto-life-and-analytical-sciences",
+   "name": "Rayto Life and Analytical Sciences Co,. LTD",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "sansure-biotech",
+   "name": "Sansure Biotech Inc.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "seamaty-diagnostic",
+   "name": "Seamaty Diagnostic Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
    "latest_sfda_expiry": ""
   },
   {
@@ -1655,7 +2132,7 @@
    "suppliers": [
     "400482"
    ],
-   "latest_sfda_expiry": "2027-01-07"
+   "latest_sfda_expiry": "2027-04-04"
   },
   {
    "slug": "shandong-lianfa-medical-plastic-products",
@@ -1705,7 +2182,7 @@
    "suppliers": [
     "400482"
    ],
-   "latest_sfda_expiry": "2028-04-12"
+   "latest_sfda_expiry": "2024-05-26"
   },
   {
    "slug": "shanghai-henlius-biopharmaceutical",
@@ -1725,6 +2202,15 @@
    "suppliers": [
     "400154"
    ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shanghai-kehua-bioengineering",
+   "name": "Shanghai Kehua Bioengineering Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
    "latest_sfda_expiry": ""
   },
   {
@@ -1757,7 +2243,7 @@
     "400529",
     "401297"
    ],
-   "latest_sfda_expiry": "2028-10-17"
+   "latest_sfda_expiry": "2028-08-25"
   },
   {
    "slug": "shaoxing-carere-medical-appliance-co",
@@ -1802,6 +2288,15 @@
    "latest_sfda_expiry": "2027-06-11"
   },
   {
+   "slug": "shenzhen-dymind-biotechnology",
+   "name": "Shenzhen Dymind Biotechnology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "shenzhen-enmind-medical-instrument",
    "name": "Shenzhen Enmind Medical Instrument",
    "entity": "confirmed",
@@ -1829,6 +2324,15 @@
    "suppliers": [
     "400611"
    ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shenzhen-heto-medical-tech",
+   "name": "Shenzhen Heto Medical Tech Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
    "latest_sfda_expiry": ""
   },
   {
@@ -1883,6 +2387,24 @@
    "latest_sfda_expiry": ""
   },
   {
+   "slug": "shenzhen-xilaiheng-medical-electronics",
+   "name": "Shenzhen Xilaiheng Medical Electronics Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "shenzhen-yhlo-biotech",
+   "name": "Shenzhen YHLO Biotech Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "shenzhen-zoweetek-electronics",
    "name": "Shenzhen Zoweetek Electronics Limited",
    "entity": "pending",
@@ -1891,6 +2413,15 @@
    "suppliers": [
     "400413"
    ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "sichuan-orienter-biotechnology",
+   "name": "Sichuan Orienter Biotechnology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
    "latest_sfda_expiry": ""
   },
   {
@@ -1994,6 +2525,15 @@
    "latest_sfda_expiry": "2027-09-10"
   },
   {
+   "slug": "suzhou-molarray",
+   "name": "Suzhou Molarray Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "suzhou-silvan-medical-device",
    "name": "Suzhou Silvan Medical Device Co,. Ltd",
    "entity": "confirmed",
@@ -2028,6 +2568,24 @@
    "latest_sfda_expiry": ""
   },
   {
+   "slug": "tellgen",
+   "name": "Tellgen Corporation",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "tianjin-bai-lixin-bio-tech",
+   "name": "Tianjin Bai Lixin Bio-tech Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "tianjin-jinteng-experiment-equipment",
    "name": "Tianjin Jinteng Experiment Equipment Co.",
    "entity": "pending",
@@ -2036,6 +2594,15 @@
    "suppliers": [
     "400249"
    ],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "tianjin-locmedt-technologies",
+   "name": "Tianjin LOCMEDT Technologies Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
    "latest_sfda_expiry": ""
   },
   {
@@ -2066,6 +2633,15 @@
    "latest_sfda_expiry": "2027-10-09"
   },
   {
+   "slug": "tigsun-diagnostics",
+   "name": "Tigsun Diagnostics Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "unimicro-medical-systems-shenzhen",
    "name": "Unimicro Medical Systems(ShenZhen) Co.,",
    "entity": "confirmed",
@@ -2081,7 +2657,16 @@
     "400190",
     "401373"
    ],
-   "latest_sfda_expiry": "2027-05-03"
+   "latest_sfda_expiry": "2029-10-13"
+  },
+  {
+   "slug": "urit",
+   "name": "URIT",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "vhmed-nantong",
@@ -2123,6 +2708,15 @@
    "latest_sfda_expiry": ""
   },
   {
+   "slug": "wuhan-easydiagnosis-biomedicine",
+   "name": "Wuhan EasyDiagnosis Biomedicine Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "wuhan-fine-biotech",
    "name": "Wuhan Fine Biotech Co., Ltd.",
    "entity": "pending",
@@ -2147,6 +2741,15 @@
     "400798"
    ],
    "latest_sfda_expiry": "2027-05-26"
+  },
+  {
+   "slug": "wuxi-biohermes-bio-medical-technology",
+   "name": "Wuxi Biohermes Bio & Medical Technology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "wuxi-nest",
@@ -2187,6 +2790,33 @@
    "latest_sfda_expiry": "2029-01-19"
   },
   {
+   "slug": "xiamen-biotime-biotechnology",
+   "name": "Xiamen Biotime Biotechnology Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "xiamen-boson-biotech",
+   "name": "Xiamen Boson Biotech Co., Ltd",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "xiamen-zeesan-biotech",
+   "name": "Xiamen Zeesan Biotech Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
    "slug": "yangzhou-super-union-med-mater",
    "name": "Yangzhou Super Union Med Mater",
    "entity": "pending",
@@ -2201,7 +2831,7 @@
    "slug": "yangzhou-superunion-import-export",
    "name": "Yangzhou Superunion Import And Export",
    "entity": "pending",
-   "whx2027": false,
+   "whx2027": true,
    "categories": [
     "检验通用试剂/耗材",
     "消毒供应/包装"
@@ -2365,6 +2995,24 @@
     "400075"
    ],
    "latest_sfda_expiry": "2029-06-17"
+  },
+  {
+   "slug": "zhuhai-lituo-biotechnology",
+   "name": "Zhuhai Lituo Biotechnology Co., Ltd.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
+  },
+  {
+   "slug": "zhuhai-livzon-diagnostics",
+   "name": "Zhuhai Livzon Diagnostics INC.",
+   "entity": "confirmed",
+   "whx2027": true,
+   "categories": [],
+   "suppliers": [],
+   "latest_sfda_expiry": ""
   },
   {
    "slug": "zhuhai-pusen-medical-tech",
