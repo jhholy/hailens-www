@@ -121,6 +121,17 @@ and gives the reason.</p>
 <p>Not found means the register was queried on the data date with the manufacturer's name forms and returned no
 record that matches this legal entity. The page lists every place that was checked, with the query string and
 the query result. A register that could not be queried is shown as Source unavailable, never as Not found.</p>
+<h2>Name match (SFDA)</h2>
+<p>SFDA listing records do not publish the manufacturer's company registration code or address. When the manufacturer
+name printed on an SFDA record matches one of the company's known name forms, the page labels it <b>Name match</b>.
+The listing number, status, expiry date and authorized representative (ARL) are copied from the SFDA response; the
+legal entity behind the name is not independently confirmed. This is not a finding that the product is unregistered.</p>
+<p><b>How to verify:</b> 1) open the SFDA listing record and check the manufacturer name printed there; 2) ask the
+factory for its SFDA authorization number and the name it registered under; 3) ask the Saudi authorized representative
+(ARL) for the authorization letter.</p>
+<p>For US, EU and CN, a record is <b>Confirmed</b> when a second identifier (registration number, SRN, FEI, address)
+links it to the company; otherwise it shows as <b>Records found, identity unconfirmed</b>. The SFDA column uses
+Name match because SFDA does not publish such identifiers.</p>
 <h2>Coverage and blind spots</h2>
 <ul>
 <li>US registration is annual: the listing shows a registration expiry year, not a day-level date.</li>
